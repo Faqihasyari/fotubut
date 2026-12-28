@@ -34,7 +34,7 @@ export function AppShell({ children, banner }: AppShellProps) {
     screen === 'home' || screen === 'frames' || screen === 'result';
 
   return (
-    <div className="relative flex min-h-dvh w-full flex-col overflow-x-hidden bg-[var(--bg-shell)]">
+    <div className="relative flex min-h-dvh w-full flex-col overflow-x-clip bg-[var(--bg-shell)]">
       {showAmbient && <AmbientBackground />}
       {banner && <div className="relative z-20">{banner}</div>}
 
