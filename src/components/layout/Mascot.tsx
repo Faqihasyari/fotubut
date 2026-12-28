@@ -20,30 +20,27 @@ export function BrandLogo({ className = '' }: LogoMarkProps) {
         role="img"
         aria-label={t(locale, 'brand.logoAlt')}
       >
-        <rect
-          x="8"
-          y="10"
-          width="48"
-          height="44"
-          rx="15"
+        <path
+          d="M16 11C24 13.5 40 13.5 48 11C53 9.5 56 13 54.5 18C52.5 25 52.5 38 54.5 46C56 51.5 52.5 54.5 47 53C39 51 25 51 17 53C11.5 54.5 8 51.5 9.5 46C11.5 38 11.5 25 9.5 18C8 13 11 9.5 16 11Z"
           fill="var(--mascot-fill)"
           stroke="var(--ink-primary)"
-          strokeWidth="6"
+          strokeWidth="5.5"
+          strokeLinecap="round"
           strokeLinejoin="round"
         />
         <rect
           x="21"
-          y="25"
+          y="24"
           width="7"
-          height="14"
+          height="15"
           rx="3.5"
           fill="var(--ink-primary)"
         />
         <rect
           x="36"
-          y="25"
+          y="24"
           width="7"
-          height="14"
+          height="15"
           rx="3.5"
           fill="var(--ink-primary)"
         />
@@ -61,7 +58,7 @@ interface MascotProps {
 }
 
 /**
- * Full squishy mascot with noodle arms and sparkle accents,
+ * Full squishy pillow mascot with noodle arms and clean sparkle accents,
  * rendered only in DOM outside Konva <Stage>.
  */
 export function Mascot({ className = '', decorative = false }: MascotProps) {
@@ -69,109 +66,124 @@ export function Mascot({ className = '', decorative = false }: MascotProps) {
 
   return (
     <svg
-      viewBox="0 0 240 220"
+      viewBox="0 0 260 220"
       fill="none"
       className={`animate-mascot-float select-none ${className}`}
       role={decorative ? undefined : 'img'}
       aria-hidden={decorative ? true : undefined}
       aria-label={decorative ? undefined : t(locale, 'brand.mascotAlt')}
     >
-      {/* Sparkle accents */}
-      <path
-        d="M34 42L38 52L48 56L38 60L34 70L30 60L20 56L30 52L34 42Z"
-        fill="var(--mascot-accent)"
-        stroke="var(--ink-primary)"
-        strokeWidth="3.5"
-        strokeLinejoin="round"
-      />
-      <path
-        d="M204 28L207 36L215 39L207 42L204 50L201 42L193 39L201 36L204 28Z"
-        fill="var(--mascot-accent)"
-        stroke="var(--ink-primary)"
-        strokeWidth="3"
-        strokeLinejoin="round"
-      />
-      <circle
-        cx="196"
-        cy="170"
-        r="6"
-        fill="var(--mascot-accent)"
-        stroke="var(--ink-primary)"
-        strokeWidth="3"
+      {/* Soft ground shadow */}
+      <ellipse
+        cx="130"
+        cy="194"
+        rx="64"
+        ry="9"
+        fill="var(--ink-primary)"
+        fillOpacity="0.1"
       />
 
-      {/* Left noodle arm (waving) */}
+      {/* Minimal sparkle & celebratory burst accents */}
       <path
-        d="M54 126C36 118 26 98 34 84"
-        stroke="var(--ink-primary)"
-        strokeWidth="11"
+        d="M36 52L39.5 61.5L49 65L39.5 68.5L36 78L32.5 68.5L23 65L32.5 61.5L36 52Z"
+        fill="var(--mascot-accent)"
+      />
+      <path
+        d="M222 50L225.5 59.5L235 63L225.5 66.5L222 76L218.5 66.5L209 63L218.5 59.5L222 50Z"
+        fill="var(--mascot-accent)"
+      />
+      <path
+        d="M188 26L193 15"
+        stroke="#7AD696"
+        strokeWidth="4"
         strokeLinecap="round"
       />
       <path
-        d="M54 126C36 118 26 98 34 84"
-        stroke="var(--mascot-fill)"
-        strokeWidth="4.5"
+        d="M198 30L208 22"
+        stroke="#7AD696"
+        strokeWidth="4"
         strokeLinecap="round"
+      />
+      <path
+        d="M203 39L214 37"
+        stroke="#7AD696"
+        strokeWidth="4"
+        strokeLinecap="round"
+      />
+      <circle cx="44" cy="158" r="4.5" fill="#8CDDA5" />
+      <circle cx="216" cy="152" r="4.5" fill="#8CDDA5" />
+
+      {/* Left noodle arm */}
+      <path
+        d="M72 132C55 130 43 122 39 109C36 100 41 92 48 93C53 94 55 101 53 107C56 114 63 118 74 118"
+        fill="var(--mascot-fill)"
+        stroke="var(--ink-primary)"
+        strokeWidth="8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
       />
 
       {/* Right noodle arm */}
       <path
-        d="M186 126C204 122 212 106 204 92"
-        stroke="var(--ink-primary)"
-        strokeWidth="11"
-        strokeLinecap="round"
-      />
-      <path
-        d="M186 126C204 122 212 106 204 92"
-        stroke="var(--mascot-fill)"
-        strokeWidth="4.5"
-        strokeLinecap="round"
-      />
-
-      {/* Soft ground shadow */}
-      <ellipse
-        cx="120"
-        cy="196"
-        rx="58"
-        ry="10"
-        fill="var(--ink-primary)"
-        fillOpacity="0.12"
-      />
-
-      {/* Squishy box body */}
-      <path
-        d="M52 72C52 50 68 38 120 38C172 38 188 50 188 72V146C188 168 172 180 120 180C68 180 52 168 52 146V72Z"
+        d="M188 132C205 130 217 123 222 111C225 104 221 97 214 98C209 99 207 104 206 109C202 115 196 118 186 118"
         fill="var(--mascot-fill)"
         stroke="var(--ink-primary)"
         strokeWidth="8"
+        strokeLinecap="round"
         strokeLinejoin="round"
       />
 
-      {/* Subtle highlight */}
+      {/* Squishy pillow body */}
       <path
-        d="M72 56C82 50 100 48 118 48"
-        stroke="#FFFFFF"
-        strokeOpacity="0.65"
-        strokeWidth="5"
+        d="M78 46C99 54 161 54 182 46C195 41 203 49 199 63C192 86 192 132 199 158C203 172 194 181 180 177C158 171 102 171 80 177C66 181 57 172 61 158C68 132 68 86 61 63C57 49 65 41 78 46Z"
+        fill="var(--mascot-fill)"
+        stroke="var(--ink-primary)"
+        strokeWidth="8.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+
+      {/* Seamless arm-body join */}
+      <path
+        d="M68 114C69 124 69 131 68 137"
+        stroke="var(--mascot-fill)"
+        strokeWidth="9"
+        strokeLinecap="round"
+      />
+      <path
+        d="M192 114C191 124 191 131 192 137"
+        stroke="var(--mascot-fill)"
+        strokeWidth="9"
         strokeLinecap="round"
       />
 
-      {/* Vertical capsule eyes with gentle periodic blink */}
-      <g className="animate-mascot-blink" style={{ transformOrigin: '120px 106px' }}>
+      {/* Subtle bottom pillow shading */}
+      <path
+        d="M76 164C104 159 156 159 184 164"
+        stroke="#96DFAA"
+        strokeWidth="6"
+        strokeLinecap="round"
+      />
+
+      {/* Vertical capsule eyes with periodic blink */}
+      <g
+        className="animate-mascot-blink"
+        style={{ transformOrigin: '130px 109px' }}
+      >
         <rect
-          x="92"
-          y="90"
-          width="14"
-          height="32"
-          rx="7"
+          x="103"
+          y="92"
+          width="15"
+          height="34"
+          rx="7.5"
           fill="var(--ink-primary)"
         />
         <rect
-          x="134"
-          y="90"
-          width="14"
-          height="32"
-          rx="7"
+          x="142"
+          y="92"
+          width="15"
+          height="34"
+          rx="7.5"
           fill="var(--ink-primary)"
         />
       </g>
