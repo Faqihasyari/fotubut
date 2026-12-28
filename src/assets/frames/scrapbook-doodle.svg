@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 3600" fill="none">
+  <defs>
+    <clipPath id="scrapbook-frame-area">
+      <path
+        clip-rule="evenodd"
+        d="M0 0H1200V3600H0ZM90 120H1110V840H90ZM90 900H1110V1620H90ZM90 1680H1110V2400H90ZM90 2460H1110V3180H90Z"
+      />
+    </clipPath>
+    <pattern id="scrapbook-paper" width="64" height="64" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="18" r="2" fill="#C89D72" fill-opacity="0.25" />
+      <circle cx="46" cy="48" r="2.2" fill="#C89D72" fill-opacity="0.22" />
+    </pattern>
+    <!-- Hand-drawn star doodle -->
+    <path
+      id="scrap-star"
+      d="M0 -24L7 -7L25 -5L11 7L15 24L0 14L-15 24L-11 7L-25 -5L-7 -7Z"
+      fill="#FFD166"
+      stroke="#4A3728"
+      stroke-width="4"
+      stroke-linejoin="round"
+    />
+    <!-- Hand-drawn daisy -->
+    <g id="scrap-flower">
+      <circle cx="0" cy="-16" r="9" fill="#FFFFFF" stroke="#4A3728" stroke-width="3.5" />
+      <circle cx="15" cy="-5" r="9" fill="#FFFFFF" stroke="#4A3728" stroke-width="3.5" />
+      <circle cx="9" cy="13" r="9" fill="#FFFFFF" stroke="#4A3728" stroke-width="3.5" />
+      <circle cx="-9" cy="13" r="9" fill="#FFFFFF" stroke="#4A3728" stroke-width="3.5" />
+      <circle cx="-15" cy="-5" r="9" fill="#FFFFFF" stroke="#4A3728" stroke-width="3.5" />
+      <circle cx="0" cy="0" r="9" fill="#FF9B42" stroke="#4A3728" stroke-width="3.5" />
+    </g>
+    <!-- Kraft tape piece -->
+    <rect
+      id="scrap-tape"
+      x="-68"
+      y="-18"
+      width="136"
+      height="36"
+      rx="4"
+      fill="#F4D5A6"
+      fill-opacity="0.88"
+      stroke="#C89D72"
+      stroke-width="3"
+    />
+  </defs>
+
+  <!-- Base cutout layer -->
+  <path
+    fill-rule="evenodd"
+    fill="#FDF5E6"
+    d="M0 0H1200V3600H0ZM90 120H1110V840H90ZM90 900H1110V1620H90ZM90 1680H1110V2400H90ZM90 2460H1110V3180H90Z"
+  />
+
+  <g clip-path="url(#scrapbook-frame-area)">
+    <rect width="1200" height="3600" fill="url(#scrapbook-paper)" />
+
+    <!-- Torn kraft corner patches -->
+    <path d="M0 0H290L240 95H0Z" fill="#F4E4C8" />
+    <path d="M910 0H1200V110L955 75Z" fill="#F4E4C8" />
+    <path d="M0 3470L280 3510L230 3600H0Z" fill="#F4E4C8" />
+    <path d="M920 3510H1200V3600H960Z" fill="#F4E4C8" />
+
+    <!-- Outer dashed stitching -->
+    <rect
+      x="30"
+      y="30"
+      width="1140"
+      height="3540"
+      rx="26"
+      stroke="#C89D72"
+      stroke-width="5"
+      stroke-dasharray="18 14"
+      stroke-linecap="round"
+    />
+
+    <!-- Dashed stitched frames around the 4 slots -->
+    <g stroke="#FF9B42" stroke-width="6" stroke-dasharray="16 12" stroke-linecap="round">
+      <rect x="84" y="114" width="1032" height="732" rx="10" fill="none" />
+      <rect x="84" y="894" width="1032" height="732" rx="10" fill="none" />
+      <rect x="84" y="1674" width="1032" height="732" rx="10" fill="none" />
+      <rect x="84" y="2454" width="1032" height="732" rx="10" fill="none" />
+    </g>
+
+    <!-- Header hand-drawn squiggle, tape, and doodles -->
+    <path
+      d="M220 62Q260 36 300 62T380 62T460 62"
+      stroke="#FF9B42"
+      stroke-width="7"
+      stroke-linecap="round"
+    />
+    <path
+      d="M740 62Q780 36 820 62T900 62T980 62"
+      stroke="#FF9B42"
+      stroke-width="7"
+      stroke-linecap="round"
+    />
+    <use href="#scrap-star" transform="translate(600 58) scale(1.1)" />
+
+    <!-- Kraft tape strips holding corners -->
+    <use href="#scrap-tape" transform="translate(132 108) rotate(-25)" />
+    <use href="#scrap-tape" transform="translate(1070 848) rotate(-22)" />
+    <use href="#scrap-tape" transform="translate(1070 896) rotate(24)" />
+    <use href="#scrap-tape" transform="translate(130 1676) rotate(-22)" />
+    <use href="#scrap-tape" transform="translate(1070 2456) rotate(22)" />
+
+    <!-- Side hand-drawn daisies, stars & spirals -->
+    <use href="#scrap-flower" transform="translate(46 470) scale(0.95)" />
+    <use href="#scrap-star" transform="translate(1154 1260) scale(0.9)" />
+    <use href="#scrap-flower" transform="translate(46 2040) scale(0.95)" />
+    <use href="#scrap-star" transform="translate(1154 2820) scale(0.9)" />
+
+    <!-- Orange spiral doodles between slots -->
+    <path
+      d="M540 870C555 852 575 888 595 870C615 852 635 888 655 870"
+      stroke="#FFD166"
+      stroke-width="7"
+      stroke-linecap="round"
+    />
+    <path
+      d="M540 1650C555 1632 575 1668 595 1650C615 1632 635 1668 655 1650"
+      stroke="#FF9B42"
+      stroke-width="7"
+      stroke-linecap="round"
+    />
+    <path
+      d="M540 2430C555 2412 575 2448 595 2430C615 2412 635 2448 655 2430"
+      stroke="#FFD166"
+      stroke-width="7"
+      stroke-linecap="round"
+    />
+
+    <!-- Footer area (y=3180..3600): keep y=3210..3435 clear for date & caption -->
+    <path
+      d="M270 3465Q350 3440 430 3465T590 3465T750 3465T930 3465"
+      stroke="#FF9B42"
+      stroke-width="6"
+      stroke-linecap="round"
+    />
+    <use href="#scrap-flower" transform="translate(340 3525) scale(1.1)" />
+    <use href="#scrap-star" transform="translate(600 3525) scale(1.05)" />
+    <use href="#scrap-flower" transform="translate(860 3525) scale(1.1)" />
+  </g>
+</svg>

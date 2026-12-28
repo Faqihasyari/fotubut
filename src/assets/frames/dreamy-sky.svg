@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 3600" fill="none">
+  <defs>
+    <clipPath id="dreamy-frame-area">
+      <path
+        clip-rule="evenodd"
+        d="M0 0H1200V3600H0ZM90 120H1110V840H90ZM90 900H1110V1620H90ZM90 1680H1110V2400H90ZM90 2460H1110V3180H90Z"
+      />
+    </clipPath>
+    <linearGradient id="dreamy-sky-grad" x1="600" y1="0" x2="600" y2="3600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DFF1FF" />
+      <stop offset="48%" stop-color="#EDF7FF" />
+      <stop offset="100%" stop-color="#DCEEFF" />
+    </linearGradient>
+    <!-- Fluffy cloud cluster -->
+    <g id="dreamy-cloud">
+      <circle cx="-42" cy="8" r="28" fill="#CBE6FF" />
+      <circle cx="0" cy="-6" r="36" fill="#CBE6FF" />
+      <circle cx="42" cy="8" r="26" fill="#CBE6FF" />
+      <rect x="-46" y="4" width="92" height="30" rx="15" fill="#CBE6FF" />
+      <circle cx="-42" cy="2" r="28" fill="#FFFFFF" />
+      <circle cx="0" cy="-12" r="36" fill="#FFFFFF" />
+      <circle cx="42" cy="2" r="26" fill="#FFFFFF" />
+      <rect x="-46" y="-2" width="92" height="30" rx="15" fill="#FFFFFF" />
+    </g>
+    <!-- Golden 4-point sparkle -->
+    <path
+      id="dreamy-sparkle"
+      d="M0 -24L6 -6L24 0L6 6L0 24L-6 6L-24 0L-6 -6Z"
+      fill="#FFD966"
+    />
+    <!-- Translucent sky bubble -->
+    <g id="dreamy-bubble">
+      <circle cx="0" cy="0" r="22" fill="#9ED2FF" fill-opacity="0.45" stroke="#FFFFFF" stroke-width="4" />
+      <path d="M-11 -6C-9 -12 -3 -15 3 -14" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" />
+    </g>
+  </defs>
+
+  <!-- Base cutout layer -->
+  <path
+    fill-rule="evenodd"
+    fill="#EBF6FF"
+    d="M0 0H1200V3600H0ZM90 120H1110V840H90ZM90 900H1110V1620H90ZM90 1680H1110V2400H90ZM90 2460H1110V3180H90Z"
+  />
+
+  <g clip-path="url(#dreamy-frame-area)">
+    <rect width="1200" height="3600" fill="url(#dreamy-sky-grad)" />
+
+    <!-- Crisp sky-blue & white rounded frames around the 4 slots -->
+    <g stroke="#FFFFFF" stroke-width="10">
+      <rect x="85" y="115" width="1030" height="730" rx="12" fill="none" />
+      <rect x="85" y="895" width="1030" height="730" rx="12" fill="none" />
+      <rect x="85" y="1675" width="1030" height="730" rx="12" fill="none" />
+      <rect x="85" y="2455" width="1030" height="730" rx="12" fill="none" />
+    </g>
+    <g stroke="#9ED2FF" stroke-width="4">
+      <rect x="82" y="112" width="1036" height="736" rx="14" fill="none" />
+      <rect x="82" y="892" width="1036" height="736" rx="14" fill="none" />
+      <rect x="82" y="1672" width="1036" height="736" rx="14" fill="none" />
+      <rect x="82" y="2452" width="1036" height="736" rx="14" fill="none" />
+    </g>
+
+    <!-- Header clouds & stars -->
+    <use href="#dreamy-cloud" transform="translate(210 66) scale(1.1)" />
+    <use href="#dreamy-cloud" transform="translate(990 70) scale(1.05)" />
+    <use href="#dreamy-sparkle" transform="translate(600 58) scale(1.15)" />
+    <use href="#dreamy-sparkle" transform="translate(460 66) scale(0.6)" />
+    <use href="#dreamy-sparkle" transform="translate(740 66) scale(0.6)" />
+
+    <!-- Inter-slot drifting clouds & golden sparkles -->
+    <use href="#dreamy-cloud" transform="translate(175 872) scale(0.85)" />
+    <use href="#dreamy-sparkle" transform="translate(1030 870) scale(0.75)" />
+    <use href="#dreamy-bubble" transform="translate(940 870) scale(0.65)" />
+
+    <use href="#dreamy-cloud" transform="translate(1015 1650) scale(0.88)" />
+    <use href="#dreamy-sparkle" transform="translate(170 1650) scale(0.8)" />
+    <use href="#dreamy-bubble" transform="translate(250 1650) scale(0.65)" />
+
+    <use href="#dreamy-cloud" transform="translate(200 2430) scale(0.85)" />
+    <use href="#dreamy-sparkle" transform="translate(1010 2430) scale(0.8)" />
+
+    <!-- Side margin bubbles & sparkles -->
+    <use href="#dreamy-bubble" transform="translate(44 380) scale(0.95)" />
+    <use href="#dreamy-sparkle" transform="translate(1154 520) scale(0.85)" />
+    <use href="#dreamy-sparkle" transform="translate(44 1280) scale(0.8)" />
+    <use href="#dreamy-bubble" transform="translate(1154 1340) scale(1.0)" />
+    <use href="#dreamy-bubble" transform="translate(46 2040) scale(0.9)" />
+    <use href="#dreamy-sparkle" transform="translate(1152 2120) scale(0.85)" />
+    <use href="#dreamy-sparkle" transform="translate(46 2860) scale(0.85)" />
+    <use href="#dreamy-bubble" transform="translate(1156 2920) scale(0.95)" />
+
+    <!-- Footer area (y=3180..3600): keep y=3210..3440 clear for date & caption -->
+    <use href="#dreamy-cloud" transform="translate(170 3510) scale(1.35)" />
+    <use href="#dreamy-cloud" transform="translate(1030 3515) scale(1.3)" />
+    <use href="#dreamy-sparkle" transform="translate(600 3500) scale(1.1)" />
+    <use href="#dreamy-bubble" transform="translate(450 3512) scale(0.8)" />
+    <use href="#dreamy-bubble" transform="translate(750 3512) scale(0.8)" />
+  </g>
+</svg>

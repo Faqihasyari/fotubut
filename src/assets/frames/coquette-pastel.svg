@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 3600" fill="none">
+  <defs>
+    <clipPath id="coquette-frame-area">
+      <path
+        clip-rule="evenodd"
+        d="M0 0H1200V3600H0ZM90 120H1110V840H90ZM90 900H1110V1620H90ZM90 1680H1110V2400H90ZM90 2460H1110V3180H90Z"
+      />
+    </clipPath>
+    <pattern id="coquette-dots" width="80" height="80" patternUnits="userSpaceOnUse">
+      <circle cx="20" cy="20" r="7" fill="#F9C6D3" fill-opacity="0.65" />
+      <circle cx="60" cy="60" r="5.5" fill="#F9C6D3" fill-opacity="0.5" />
+    </pattern>
+    <!-- Reusable satin ribbon bow centered at (0,0) -->
+    <g id="coquette-bow">
+      <!-- Tails -->
+      <path
+        d="M-8 6C-22 22 -38 42 -48 56L-24 50L-12 62C-6 44 -2 24 -2 8Z"
+        fill="#F08CA8"
+        stroke="#C95B7B"
+        stroke-width="4"
+        stroke-linejoin="round"
+      />
+      <path
+        d="M8 6C22 22 38 42 48 56L24 50L12 62C6 44 2 24 2 8Z"
+        fill="#F08CA8"
+        stroke="#C95B7B"
+        stroke-width="4"
+        stroke-linejoin="round"
+      />
+      <!-- Left & right loops -->
+      <path
+        d="M-6 0C-34 -26 -64 -18 -58 6C-52 28 -22 22 -6 4Z"
+        fill="#F7A7BE"
+        stroke="#C95B7B"
+        stroke-width="4"
+        stroke-linejoin="round"
+      />
+      <path
+        d="M6 0C34 -26 64 -18 58 6C52 28 22 22 6 4Z"
+        fill="#F7A7BE"
+        stroke="#C95B7B"
+        stroke-width="4"
+        stroke-linejoin="round"
+      />
+      <!-- Inner folds -->
+      <path d="M-12 0C-28 -8 -42 -4 -44 4" stroke="#FFF1F4" stroke-width="3.5" stroke-linecap="round" />
+      <path d="M12 0C28 -8 42 -4 44 4" stroke="#FFF1F4" stroke-width="3.5" stroke-linecap="round" />
+      <!-- Center knot -->
+      <rect x="-11" y="-10" width="22" height="22" rx="9" fill="#F08CA8" stroke="#C95B7B" stroke-width="4" />
+    </g>
+    <!-- Reusable tiny heart -->
+    <path
+      id="coquette-heart"
+      d="M0 10C-10 -2 -22 6 -16 18C-12 25 0 32 0 32C0 32 12 25 16 18C22 6 10 -2 0 10Z"
+      fill="#F08CA8"
+    />
+  </defs>
+
+  <!-- Base cutout layer -->
+  <path
+    fill-rule="evenodd"
+    fill="#FFF1F4"
+    d="M0 0H1200V3600H0ZM90 120H1110V840H90ZM90 900H1110V1620H90ZM90 1680H1110V2400H90ZM90 2460H1110V3180H90Z"
+  />
+
+  <g clip-path="url(#coquette-frame-area)">
+    <!-- Soft polka dots -->
+    <rect width="1200" height="3600" fill="url(#coquette-dots)" />
+
+    <!-- Outer delicate scallop & inner cream border -->
+    <rect
+      x="28"
+      y="28"
+      width="1144"
+      height="3544"
+      rx="36"
+      stroke="#F9C6D3"
+      stroke-width="10"
+      stroke-dasharray="4 26"
+      stroke-linecap="round"
+    />
+    <rect
+      x="46"
+      y="46"
+      width="1108"
+      height="3508"
+      rx="26"
+      stroke="#F08CA8"
+      stroke-width="4"
+      stroke-opacity="0.55"
+    />
+
+    <!-- Delicate double lace borders framing the 4 exact 17:12 slots -->
+    <g stroke="#F08CA8" stroke-width="6">
+      <rect x="86" y="116" width="1028" height="728" rx="8" fill="none" />
+      <rect x="86" y="896" width="1028" height="728" rx="8" fill="none" />
+      <rect x="86" y="1676" width="1028" height="728" rx="8" fill="none" />
+      <rect x="86" y="2456" width="1028" height="728" rx="8" fill="none" />
+    </g>
+    <g stroke="#FFFFFF" stroke-width="8" stroke-dasharray="1 22" stroke-linecap="round">
+      <rect x="76" y="106" width="1048" height="748" rx="14" fill="none" />
+      <rect x="76" y="886" width="1048" height="748" rx="14" fill="none" />
+      <rect x="76" y="1666" width="1048" height="748" rx="14" fill="none" />
+      <rect x="76" y="2446" width="1048" height="748" rx="14" fill="none" />
+    </g>
+
+    <!-- Header top centerpiece bow + pearl row -->
+    <g transform="translate(600 64) scale(0.9)">
+      <use href="#coquette-bow" />
+    </g>
+    <circle cx="480" cy="64" r="7" fill="#FFFFFF" stroke="#F08CA8" stroke-width="3" />
+    <circle cx="445" cy="64" r="5" fill="#F9C6D3" />
+    <circle cx="720" cy="64" r="7" fill="#FFFFFF" stroke="#F08CA8" stroke-width="3" />
+    <circle cx="755" cy="64" r="5" fill="#F9C6D3" />
+
+    <!-- Alternating bows & cute hearts along slot edges -->
+    <g transform="translate(115 115) rotate(-18) scale(0.75)">
+      <use href="#coquette-bow" />
+    </g>
+    <g transform="translate(1085 842) rotate(16) scale(0.72)">
+      <use href="#coquette-bow" />
+    </g>
+    <g transform="translate(1090 902) rotate(14) scale(0.75)">
+      <use href="#coquette-bow" />
+    </g>
+    <g transform="translate(112 1678) rotate(-15) scale(0.72)">
+      <use href="#coquette-bow" />
+    </g>
+    <g transform="translate(1088 2458) rotate(15) scale(0.75)">
+      <use href="#coquette-bow" />
+    </g>
+
+    <!-- Side margin hearts -->
+    <use href="#coquette-heart" transform="translate(45 470) scale(0.85)" />
+    <use href="#coquette-heart" transform="translate(1155 1250) scale(0.85)" />
+    <use href="#coquette-heart" transform="translate(45 2030) scale(0.85)" />
+    <use href="#coquette-heart" transform="translate(1155 2810) scale(0.85)" />
+
+    <!-- Footer area (y=3180..3600): keep y=3210..3440 clear for date & caption -->
+    <path
+      d="M240 3470C360 3448 470 3448 600 3466C730 3448 840 3448 960 3470"
+      stroke="#F08CA8"
+      stroke-width="4"
+      stroke-dasharray="8 12"
+      stroke-linecap="round"
+    />
+    <g transform="translate(600 3512) scale(0.88)">
+      <use href="#coquette-bow" />
+    </g>
+    <use href="#coquette-heart" transform="translate(210 3488) rotate(-12) scale(0.95)" />
+    <use href="#coquette-heart" transform="translate(990 3488) rotate(12) scale(0.95)" />
+  </g>
+</svg>

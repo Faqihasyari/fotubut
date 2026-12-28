@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 3600" fill="none">
+  <defs>
+    <clipPath id="y2k-frame-area">
+      <path
+        clip-rule="evenodd"
+        d="M0 0H1200V3600H0ZM90 120H1110V840H90ZM90 900H1110V1620H90ZM90 1680H1110V2400H90ZM90 2460H1110V3180H90Z"
+      />
+    </clipPath>
+    <pattern id="y2k-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#D5C7FA" stroke-width="2" />
+    </pattern>
+    <!-- Pixel star -->
+    <path
+      id="y2k-pixel-star"
+      d="M-6 -24H6V-12H14V-6H24V6H14V12H6V24H-6V12H-14V6H-24V-6H-14V-12H-6Z"
+      fill="#B5F5DC"
+      stroke="#252436"
+      stroke-width="4"
+    />
+    <!-- Pixel heart -->
+    <path
+      id="y2k-pixel-heart"
+      d="M-20 -12H-8V-20H0V-12H8V-20H20V-12H28V4H20V12H12V20H4V28H-4V20H-12V12H-20V4H-28V-12Z"
+      fill="#FF8EC7"
+      stroke="#252436"
+      stroke-width="4"
+    />
+    <!-- Striped washi tape -->
+    <g id="y2k-tape-mint">
+      <rect x="-78" y="-22" width="156" height="44" rx="4" fill="#B5F5DC" stroke="#252436" stroke-width="4" />
+      <path d="M-54 -20L-34 20M-22 -20L-2 20M10 -20L30 20M42 -20L62 20" stroke="#FFFFFF" stroke-width="5" />
+    </g>
+    <g id="y2k-tape-yellow">
+      <rect x="-74" y="-20" width="148" height="40" rx="4" fill="#FFD166" stroke="#252436" stroke-width="4" />
+      <circle cx="-40" cy="0" r="5" fill="#252436" />
+      <circle cx="0" cy="0" r="5" fill="#252436" />
+      <circle cx="40" cy="0" r="5" fill="#252436" />
+    </g>
+  </defs>
+
+  <!-- Base cutout layer -->
+  <path
+    fill-rule="evenodd"
+    fill="#EFE7FF"
+    d="M0 0H1200V3600H0ZM90 120H1110V840H90ZM90 900H1110V1620H90ZM90 1680H1110V2400H90ZM90 2460H1110V3180H90Z"
+  />
+
+  <g clip-path="url(#y2k-frame-area)">
+    <rect width="1200" height="3600" fill="url(#y2k-grid)" />
+
+    <!-- Bold Y2K side & outer border -->
+    <rect x="20" y="20" width="1160" height="3560" rx="22" stroke="#252436" stroke-width="8" />
+
+    <!-- Tactile offset charcoal shadows + thick borders on the 4 slots -->
+    <g fill="#252436">
+      <rect x="102" y="132" width="1020" height="720" rx="6" />
+      <rect x="102" y="912" width="1020" height="720" rx="6" />
+      <rect x="102" y="1692" width="1020" height="720" rx="6" />
+      <rect x="102" y="2472" width="1020" height="720" rx="6" />
+    </g>
+    <g stroke="#252436" stroke-width="8">
+      <rect x="86" y="116" width="1028" height="728" fill="none" />
+      <rect x="86" y="896" width="1028" height="728" fill="none" />
+      <rect x="86" y="1676" width="1028" height="728" fill="none" />
+      <rect x="86" y="2456" width="1028" height="728" fill="none" />
+    </g>
+
+    <!-- Header bar Y2K chrome dots & pixel stars -->
+    <rect x="90" y="42" width="1020" height="44" rx="14" fill="#B5F5DC" stroke="#252436" stroke-width="5" />
+    <circle cx="130" cy="64" r="9" fill="#FF8EC7" stroke="#252436" stroke-width="3.5" />
+    <circle cx="164" cy="64" r="9" fill="#FFD166" stroke="#252436" stroke-width="3.5" />
+    <circle cx="198" cy="64" r="9" fill="#FFFFFF" stroke="#252436" stroke-width="3.5" />
+    <use href="#y2k-pixel-star" transform="translate(600 64) scale(0.7)" />
+    <use href="#y2k-pixel-heart" transform="translate(1058 64) scale(0.65)" />
+
+    <!-- Alternating tilted washi tapes & stickerbook accents -->
+    <use href="#y2k-tape-mint" transform="translate(125 110) rotate(-22)" />
+    <use href="#y2k-tape-yellow" transform="translate(1075 846) rotate(-18)" />
+    <use href="#y2k-tape-yellow" transform="translate(1075 896) rotate(22)" />
+    <use href="#y2k-tape-mint" transform="translate(125 1676) rotate(-20)" />
+    <use href="#y2k-tape-mint" transform="translate(1075 2456) rotate(19)" />
+
+    <!-- Side pixel icons -->
+    <use href="#y2k-pixel-star" transform="translate(46 480) scale(0.9)" />
+    <use href="#y2k-pixel-heart" transform="translate(1154 1260) scale(0.85)" />
+    <use href="#y2k-pixel-star" transform="translate(46 2040) scale(0.9)" />
+    <use href="#y2k-pixel-heart" transform="translate(1154 2820) scale(0.85)" />
+
+    <!-- Footer area (y=3180..3600): keep y=3210..3440 clear for date & caption -->
+    <rect x="90" y="3460" width="1020" height="84" rx="18" fill="#B5F5DC" stroke="#252436" stroke-width="5" />
+    <use href="#y2k-pixel-star" transform="translate(220 3502) scale(0.85)" />
+    <use href="#y2k-pixel-heart" transform="translate(600 3502) scale(0.8)" />
+    <use href="#y2k-pixel-star" transform="translate(980 3502) scale(0.85)" />
+  </g>
+</svg>
