@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { t, type Locale } from '../../i18n/translations';
 import { useBoothStore, type Screen } from '../../store/useBoothStore';
+import { AmbientBackground } from './AmbientBackground';
 import { BrandLogo } from './Mascot';
 
 const SCREEN_STEP: Record<Screen, number> = {
@@ -29,12 +30,15 @@ export function AppShell({ children, banner }: AppShellProps) {
   const setLocale = useBoothStore((s) => s.setLocale);
 
   const stepNumber = SCREEN_STEP[screen];
+  const showAmbient =
+    screen === 'home' || screen === 'frames' || screen === 'result';
 
   return (
-    <div className="relative flex min-h-dvh w-full flex-col overflow-x-hidden bg-[var(--bg-shell)] bg-[radial-gradient(rgba(28,28,28,0.055)_1.2px,transparent_1.2px)] [background-size:22px_22px]">
-      {banner}
+    <div className="relative flex min-h-dvh w-full flex-col overflow-x-hidden bg-[var(--bg-shell)]">
+      {showAmbient && <AmbientBackground />}
+      {banner && <div className="relative z-20">{banner}</div>}
 
-      <div className="mx-auto flex w-full max-w-[1360px] flex-1 flex-col">
+      <div className="relative z-10 mx-auto flex w-full max-w-[1360px] flex-1 flex-col">
         <header className="relative z-20 flex items-start justify-between gap-3 px-4 pt-3 pb-1 sm:px-8 sm:pt-6 sm:pb-2 lg:px-12">
           <div className="flex items-center gap-2.5 pt-1 sm:gap-3">
             <BrandLogo />
