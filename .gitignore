@@ -35,3 +35,6 @@ pnpm-debug.log*
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Local visual references (never commit)
+_refs/
