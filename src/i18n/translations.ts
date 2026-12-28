@@ -22,6 +22,8 @@ const id = {
   'hero.ctaUpload': 'Upload Galeri',
   'hero.privacy':
     'Foto diproses lokal di browser & tidak pernah diunggah ke server.',
+  'hero.specTag': '4-CUT',
+  'hero.specSub': 'PNG 1200×3600',
   'inApp.bannerText':
     'Terbuka di browser aplikasi. Untuk hasil unduhan terbaik, buka di Chrome atau Safari.',
   'inApp.copyLink': 'Salin Tautan',
@@ -138,6 +140,8 @@ const en: Record<TranslationKey, string> = {
   'hero.ctaUpload': 'Upload Gallery',
   'hero.privacy':
     'Photos are processed locally in your browser & never uploaded.',
+  'hero.specTag': '4-CUT',
+  'hero.specSub': 'PNG 1200×3600',
   'inApp.bannerText':
     'Opened in an in-app browser. For the best download experience, open in Chrome or Safari.',
   'inApp.copyLink': 'Copy Link',

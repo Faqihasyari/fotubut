@@ -31,7 +31,7 @@ export function AppShell({ children, banner }: AppShellProps) {
   const stepNumber = SCREEN_STEP[screen];
 
   return (
-    <div className="relative flex min-h-dvh w-full flex-col overflow-x-hidden bg-[var(--bg-shell)]">
+    <div className="relative flex min-h-dvh w-full flex-col overflow-x-hidden bg-[var(--bg-shell)] bg-[radial-gradient(rgba(28,28,28,0.055)_1.2px,transparent_1.2px)] [background-size:22px_22px]">
       {banner}
 
       <div className="mx-auto flex w-full max-w-[1360px] flex-1 flex-col">

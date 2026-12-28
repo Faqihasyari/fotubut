@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 420" fill="none">
+  <!-- Soft depth shadow -->
+  <rect x="26" y="20" width="136" height="386" rx="18" fill="#1C1C1C" fill-opacity="0.14" />
+  <!-- 2.5D card thickness -->
+  <rect
+    x="22"
+    y="14"
+    width="136"
+    height="386"
+    rx="18"
+    fill="#F08CA8"
+    stroke="#1C1C1C"
+    stroke-width="5"
+  />
+  <!-- Coquette Pastel front face -->
+  <rect
+    x="14"
+    y="10"
+    width="136"
+    height="386"
+    rx="18"
+    fill="#FFF1F4"
+    stroke="#1C1C1C"
+    stroke-width="5"
+  />
+  <!-- Polka dot accents -->
+  <circle cx="30" cy="24" r="4" fill="#F9C6D3" />
+  <circle cx="134" cy="26" r="4" fill="#F9C6D3" />
+  <circle cx="28" cy="372" r="4.5" fill="#F9C6D3" />
+  <circle cx="136" cy="368" r="4.5" fill="#F9C6D3" />
+
+  <!-- Slot 1: Coquette Pink -->
+  <rect x="26" y="34" width="112" height="72" rx="8" fill="#FFD6E4" stroke="#1C1C1C" stroke-width="3.5" />
+  <circle cx="82" cy="64" r="14" fill="#FFF8FA" stroke="#1C1C1C" stroke-width="3" />
+  <path d="M58 106C58 91 68 83 82 83C96 83 106 91 106 106" fill="#F08CA8" stroke="#1C1C1C" stroke-width="3" />
+
+  <!-- Slot 2: Dreamy Sky -->
+  <rect x="26" y="116" width="112" height="72" rx="8" fill="#D9EEFF" stroke="#1C1C1C" stroke-width="3.5" />
+  <circle cx="72" cy="147" r="12" fill="#FFFDF5" stroke="#1C1C1C" stroke-width="3" />
+  <circle cx="96" cy="151" r="10" fill="#B8F2C6" stroke="#1C1C1C" stroke-width="3" />
+  <path d="M50 188C50 174 60 167 72 167C82 167 88 172 92 178C96 173 102 171 110 173C116 175 120 181 120 188" fill="#FFFFFF" stroke="#1C1C1C" stroke-width="3" />
+
+  <!-- Slot 3: Warm Peach / Coquette -->
+  <rect x="26" y="198" width="112" height="72" rx="8" fill="#FFE4C4" stroke="#1C1C1C" stroke-width="3.5" />
+  <path d="M82 214L86 224L96 227L86 230L82 240L78 230L68 227L78 224L82 214Z" fill="#FFD166" stroke="#1C1C1C" stroke-width="2.5" />
+  <circle cx="82" cy="252" r="13" fill="#FF9E64" stroke="#1C1C1C" stroke-width="3" />
+
+  <!-- Slot 4: Soft Mint / Sky -->
+  <rect x="26" y="280" width="112" height="72" rx="8" fill="#EBF6FF" stroke="#1C1C1C" stroke-width="3.5" />
+  <path d="M62 324C62 310 70 302 82 302C94 302 102 310 102 324" fill="#9ED2FF" stroke="#1C1C1C" stroke-width="3" />
+  <circle cx="82" cy="306" r="11" fill="#FFFDF5" stroke="#1C1C1C" stroke-width="3" />
+
+  <!-- Ribbon accent at top-right -->
+  <path
+    d="M120 28C124 22 132 23 130 29C136 27 139 34 132 37C128 38 124 35 120 28Z"
+    fill="#F08CA8"
+    stroke="#1C1C1C"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+
+  <!-- Clean date/caption placeholder bars (no text) -->
+  <rect x="52" y="366" width="60" height="6" rx="3" fill="#6B3A48" fill-opacity="0.45" />
+  <rect x="40" y="378" width="84" height="7" rx="3.5" fill="#6B3A48" fill-opacity="0.7" />
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 420" fill="none">
+  <!-- Soft depth shadow -->
+  <rect x="26" y="20" width="136" height="386" rx="18" fill="#1C1C1C" fill-opacity="0.14" />
+  <!-- 2.5D card thickness (Retro Y2K dark accent) -->
+  <rect
+    x="22"
+    y="14"
+    width="136"
+    height="386"
+    rx="18"
+    fill="#B5F5DC"
+    stroke="#1C1C1C"
+    stroke-width="5"
+  />
+  <!-- Retro Y2K + Scrapbook front face -->
+  <rect
+    x="14"
+    y="10"
+    width="136"
+    height="386"
+    rx="18"
+    fill="#EFE7FF"
+    stroke="#1C1C1C"
+    stroke-width="5"
+  />
+
+  <!-- Washi tape top corner -->
+  <rect
+    x="52"
+    y="4"
+    width="60"
+    height="16"
+    rx="3"
+    fill="#FFD166"
+    stroke="#1C1C1C"
+    stroke-width="3"
+  />
+
+  <!-- Slot 1: Y2K Lavender & Mint -->
+  <rect x="26" y="34" width="112" height="72" rx="8" fill="#B5F5DC" stroke="#1C1C1C" stroke-width="3.5" />
+  <rect x="58" y="50" width="48" height="22" rx="6" fill="#1C1C1C" />
+  <rect x="65" y="56" width="12" height="10" rx="2" fill="#FFFFFF" />
+  <rect x="87" y="56" width="12" height="10" rx="2" fill="#FFFFFF" />
+  <path d="M58 106C58 92 68 84 82 84C96 84 106 92 106 106" fill="#A78BFA" stroke="#1C1C1C" stroke-width="3" />
+
+  <!-- Slot 2: Scrapbook Cream & Orange -->
+  <rect x="26" y="116" width="112" height="72" rx="8" fill="#FDF5E6" stroke="#1C1C1C" stroke-width="3.5" />
+  <circle cx="82" cy="146" r="15" fill="#FF9B42" stroke="#1C1C1C" stroke-width="3" />
+  <path d="M60 188C60 174 70 166 82 166C94 166 104 174 104 188" fill="#FFD166" stroke="#1C1C1C" stroke-width="3" />
+
+  <!-- Slot 3: Dreamy Blue & Yellow -->
+  <rect x="26" y="198" width="112" height="72" rx="8" fill="#9ED2FF" stroke="#1C1C1C" stroke-width="3.5" />
+  <path d="M68 232L76 220L84 232L96 224L92 246H72L68 232Z" fill="#FFD166" stroke="#1C1C1C" stroke-width="3" stroke-linejoin="round" />
+
+  <!-- Slot 4: Sunset Coral & Cream -->
+  <rect x="26" y="280" width="112" height="72" rx="8" fill="#FFD5C2" stroke="#1C1C1C" stroke-width="3.5" />
+  <circle cx="68" cy="312" r="11" fill="#F5F4F1" stroke="#1C1C1C" stroke-width="3" />
+  <circle cx="96" cy="314" r="11" fill="#B8F2C6" stroke="#1C1C1C" stroke-width="3" />
+  <path d="M50 352C50 338 60 330 70 330C78 330 82 334 84 338C86 334 90 330 98 330C108 330 116 338 116 352" fill="#FF7A00" stroke="#1C1C1C" stroke-width="3" />
+
+  <!-- Stitch / sparkle accents -->
+  <path d="M126 364L129 371L136 374L129 377L126 384L123 377L116 374L123 371L126 364Z" fill="#FF9B42" stroke="#1C1C1C" stroke-width="2" />
+
+  <!-- Clean date/caption placeholder bars (no text) -->
+  <rect x="46" y="366" width="56" height="6" rx="3" fill="#252436" fill-opacity="0.45" />
+  <rect x="34" y="378" width="76" height="7" rx="3.5" fill="#252436" fill-opacity="0.72" />
+</svg>
