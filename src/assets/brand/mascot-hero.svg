@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" fill="none">
+  <!-- Sparkle accents -->
+  <path
+    d="M34 42L38 52L48 56L38 60L34 70L30 60L20 56L30 52L34 42Z"
+    fill="#FFD166"
+    stroke="#1C1C1C"
+    stroke-width="3.5"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M204 28L207 36L215 39L207 42L204 50L201 42L193 39L201 36L204 28Z"
+    fill="#FFD166"
+    stroke="#1C1C1C"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+  <circle cx="196" cy="170" r="6" fill="#FFD166" stroke="#1C1C1C" stroke-width="3" />
+
+  <!-- Left noodle arm (waving) -->
+  <path
+    d="M54 126C36 118 26 98 34 84"
+    stroke="#1C1C1C"
+    stroke-width="11"
+    stroke-linecap="round"
+  />
+  <path
+    d="M54 126C36 118 26 98 34 84"
+    stroke="#B8F2C6"
+    stroke-width="4.5"
+    stroke-linecap="round"
+  />
+
+  <!-- Right noodle arm -->
+  <path
+    d="M186 126C204 122 212 106 204 92"
+    stroke="#1C1C1C"
+    stroke-width="11"
+    stroke-linecap="round"
+  />
+  <path
+    d="M186 126C204 122 212 106 204 92"
+    stroke="#B8F2C6"
+    stroke-width="4.5"
+    stroke-linecap="round"
+  />
+
+  <!-- Soft ground shadow -->
+  <ellipse cx="120" cy="196" rx="58" ry="10" fill="#1C1C1C" fill-opacity="0.12" />
+
+  <!-- Squishy box body -->
+  <path
+    d="M52 72C52 50 68 38 120 38C172 38 188 50 188 72V146C188 168 172 180 120 180C68 180 52 168 52 146V72Z"
+    fill="#B8F2C6"
+    stroke="#1C1C1C"
+    stroke-width="8"
+    stroke-linejoin="round"
+  />
+
+  <!-- Subtle highlight -->
+  <path
+    d="M72 56C82 50 100 48 118 48"
+    stroke="#FFFFFF"
+    stroke-opacity="0.65"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+
+  <!-- Vertical capsule eyes -->
+  <rect x="92" y="90" width="14" height="32" rx="7" fill="#1C1C1C" />
+  <rect x="134" y="90" width="14" height="32" rx="7" fill="#1C1C1C" />
+</svg>
