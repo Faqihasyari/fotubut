@@ -19,8 +19,9 @@ interface AppShellProps {
 }
 
 /**
- * Shared warm-stone bezel shell across all 5 screens:
- * outer highlight ring, top-left brand logomark, and top-right vertical dark/light ID | EN control box.
+ * Full-bleed warm-stone layout shell across all 5 screens:
+ * top-left brand logomark, top-right vertical dark/light ID | EN control box,
+ * and centered content container without any outer bezel border.
  */
 export function AppShell({ children, banner }: AppShellProps) {
   const screen = useBoothStore((s) => s.screen);
@@ -30,16 +31,16 @@ export function AppShell({ children, banner }: AppShellProps) {
   const stepNumber = SCREEN_STEP[screen];
 
   return (
-    <div className="flex min-h-dvh w-full justify-center bg-[var(--bg-outer)] p-2 sm:p-4 lg:p-6">
-      <div className="relative flex w-full max-w-[1320px] flex-col overflow-hidden rounded-2xl border-2 border-[var(--border-bezel)] bg-[var(--bg-shell)] shadow-[0_14px_38px_rgba(28,28,28,0.08)] ring-2 ring-white/75 sm:rounded-3xl">
-        {banner}
+    <div className="relative flex min-h-dvh w-full flex-col overflow-x-hidden bg-[var(--bg-shell)]">
+      {banner}
 
-        <header className="relative z-20 flex items-start justify-between gap-3 px-4 pt-3 pb-1 sm:px-7 sm:pt-5 sm:pb-2 lg:px-10">
+      <div className="mx-auto flex w-full max-w-[1360px] flex-1 flex-col">
+        <header className="relative z-20 flex items-start justify-between gap-3 px-4 pt-3 pb-1 sm:px-8 sm:pt-6 sm:pb-2 lg:px-12">
           <div className="flex items-center gap-2.5 pt-1 sm:gap-3">
             <BrandLogo />
             {screen !== 'home' && (
               <span
-                className="font-pixel rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-2 py-1 text-[11px] leading-none text-[var(--ink-muted)] sm:text-xs"
+                className="font-pixel rounded-lg bg-[var(--bg-surface)] px-2 py-1 text-[11px] leading-none text-[var(--ink-muted)] sm:text-xs"
                 aria-label={t(locale, 'header.stepLabel', {
                   current: stepNumber,
                 })}
@@ -52,7 +53,7 @@ export function AppShell({ children, banner }: AppShellProps) {
           <div
             role="group"
             aria-label={t(locale, 'header.langToggleLabel')}
-            className="flex w-[46px] shrink-0 flex-col overflow-hidden rounded-xl border-2 border-[var(--border-bezel)] bg-[var(--bg-surface)] shadow-[0_3px_10px_rgba(28,28,28,0.08)] sm:w-[48px]"
+            className="flex w-[46px] shrink-0 flex-col overflow-hidden rounded-xl border border-[var(--border-bezel)] bg-[var(--bg-surface)] shadow-[0_2px_8px_rgba(28,28,28,0.06)] sm:w-[48px]"
           >
             {LOCALES.map((code, index) => {
               const active = locale === code;
@@ -62,14 +63,14 @@ export function AppShell({ children, banner }: AppShellProps) {
                   type="button"
                   onClick={() => setLocale(code)}
                   aria-pressed={active}
-                  className={`flex min-h-[34px] w-full cursor-pointer items-center justify-center font-pixel text-[11px] leading-none uppercase transition-colors sm:min-h-[38px] sm:text-xs ${
+                  className={`flex min-h-[36px] w-full cursor-pointer items-center justify-center font-pixel text-[11px] leading-none uppercase transition-colors sm:min-h-[40px] sm:text-xs ${
                     index === 0
                       ? 'border-b border-[var(--border-subtle)]'
                       : ''
                   } ${
                     active
                       ? 'bg-[var(--ink-primary)] text-[var(--bg-surface)]'
-                      : 'bg-[var(--bg-surface)] text-[var(--ink-primary)] hover:bg-[var(--bg-shell)]'
+                      : 'bg-[var(--bg-surface)] text-[var(--ink-primary)] hover:bg-[var(--bg-outer)]'
                   }`}
                 >
                   {code}

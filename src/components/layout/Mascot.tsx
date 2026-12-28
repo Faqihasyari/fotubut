@@ -113,9 +113,9 @@ export function Mascot({ className = '', decorative = false }: MascotProps) {
       <circle cx="44" cy="158" r="4.5" fill="#8CDDA5" />
       <circle cx="216" cy="152" r="4.5" fill="#8CDDA5" />
 
-      {/* Left noodle arm */}
+      {/* Left noodle arm (cheerful wave) */}
       <path
-        d="M72 132C55 130 43 122 39 109C36 100 41 92 48 93C53 94 55 101 53 107C56 114 63 118 74 118"
+        d="M72 132C54 130 42 120 38 105C36 96 42 90 48 93C53 96 52 103 55 109C59 116 65 118 74 118"
         fill="var(--mascot-fill)"
         stroke="var(--ink-primary)"
         strokeWidth="8"
@@ -123,9 +123,9 @@ export function Mascot({ className = '', decorative = false }: MascotProps) {
         strokeLinejoin="round"
       />
 
-      {/* Right noodle arm */}
+      {/* Right noodle arm (welcoming gesture) */}
       <path
-        d="M188 132C205 130 217 123 222 111C225 104 221 97 214 98C209 99 207 104 206 109C202 115 196 118 186 118"
+        d="M188 132C206 130 218 122 224 109C227 102 222 96 215 98C210 100 208 106 204 111C200 116 195 118 186 118"
         fill="var(--mascot-fill)"
         stroke="var(--ink-primary)"
         strokeWidth="8"

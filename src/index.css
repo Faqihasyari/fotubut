@@ -55,7 +55,7 @@
 @layer base {
   html,
   body {
-    background-color: var(--bg-outer);
+    background-color: var(--bg-shell);
     color: var(--ink-primary);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
