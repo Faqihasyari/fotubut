@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none">
+  <!-- Outer flash burst -->
+  <path
+    d="M55 12L66 36L92 31L75 52L96 68L69 72L72 98L52 80L31 94L37 69L14 58L38 46L30 22L55 34V12Z"
+    fill="#FFD166"
+    stroke="#1C1C1C"
+    stroke-width="4.5"
+    stroke-linejoin="round"
+  />
+  <!-- Inner core -->
+  <circle cx="55" cy="56" r="14" fill="#F5F4F1" stroke="#1C1C1C" stroke-width="4" />
+  <circle cx="55" cy="56" r="5" fill="#FF7A00" />
+</svg>
