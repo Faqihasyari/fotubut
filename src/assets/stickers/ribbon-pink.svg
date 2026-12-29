@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- Ribbon tails -->
+  <path d="M90 105L54 166L78 156L92 174L98 112Z" fill="#F08CA8" stroke="#1C1C1C" stroke-width="8" stroke-linejoin="round" />
+  <path d="M110 105L146 166L122 156L108 174L102 112Z" fill="#F08CA8" stroke="#1C1C1C" stroke-width="8" stroke-linejoin="round" />
+  <!-- Left & right loops -->
+  <path d="M92 92C50 40 16 58 26 96C36 130 74 118 92 98Z" fill="#FFB8CE" stroke="#1C1C1C" stroke-width="8" stroke-linejoin="round" />
+  <path d="M108 92C150 40 184 58 174 96C164 130 126 118 108 98Z" fill="#FFB8CE" stroke="#1C1C1C" stroke-width="8" stroke-linejoin="round" />
+  <!-- Inner highlights -->
+  <path d="M78 88C58 72 44 76 44 88" stroke="#FFF1F4" stroke-width="6" stroke-linecap="round" />
+  <path d="M122 88C142 72 156 76 156 88" stroke="#FFF1F4" stroke-width="6" stroke-linecap="round" />
+  <!-- Center knot -->
+  <rect x="82" y="76" width="36" height="36" rx="14" fill="#F08CA8" stroke="#1C1C1C" stroke-width="8" />
+</svg>

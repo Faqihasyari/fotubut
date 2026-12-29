@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- Strawberry body -->
+  <path
+    d="M100 174C66 174 40 136 42 96C44 64 70 54 100 54C130 54 156 64 158 96C160 136 134 174 100 174Z"
+    fill="#FF6B9E"
+    stroke="#1C1C1C"
+    stroke-width="8"
+    stroke-linejoin="round"
+  />
+  <!-- Leaf crown -->
+  <path
+    d="M60 60C68 38 86 38 100 48C114 38 132 38 140 60C124 68 112 64 100 58C88 64 76 68 60 60Z"
+    fill="#6EE7B7"
+    stroke="#1C1C1C"
+    stroke-width="7"
+    stroke-linejoin="round"
+  />
+  <!-- Seeds -->
+  <circle cx="76" cy="92" r="4.5" fill="#FFF3B0" />
+  <circle cx="122" cy="92" r="4.5" fill="#FFF3B0" />
+  <circle cx="100" cy="112" r="4.5" fill="#FFF3B0" />
+  <circle cx="80" cy="134" r="4.5" fill="#FFF3B0" />
+  <circle cx="120" cy="134" r="4.5" fill="#FFF3B0" />
+  <circle cx="100" cy="150" r="4.5" fill="#FFF3B0" />
+</svg>
