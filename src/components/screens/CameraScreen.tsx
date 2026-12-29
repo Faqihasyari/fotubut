@@ -224,12 +224,11 @@ export function CameraScreen() {
   };
 
   const handleMultiFileChange = async (event: ChangeEvent<HTMLInputElement>) => {
-    const fileList = event.target.files;
+    const files = event.target.files ? Array.from(event.target.files) : [];
     event.target.value = '';
-    if (!fileList || fileList.length === 0) return;
+    if (files.length === 0) return;
 
     setNotice(null);
-    const files = Array.from(fileList);
 
     const targetIndices = photos
       .map((slot, index) => (slot === null ? index : -1))
