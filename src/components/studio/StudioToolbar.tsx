@@ -1,4 +1,5 @@
 import {
+  Ban,
   Check,
   LayoutGrid,
   Pencil,
@@ -13,8 +14,10 @@ import { useState } from 'react';
 import { FILTER_PRESETS } from '../../config/filters';
 import { FRAMES } from '../../config/frames';
 import {
+  buildPresetStickers,
   DOODLE_BRUSH_WIDTHS,
   DOODLE_COLORS,
+  STICKER_PRESETS,
   STICKERS,
 } from '../../config/stickers';
 import { t, type TranslationKey } from '../../i18n/translations';
@@ -72,6 +75,7 @@ export function StudioToolbar({
   const photos = useBoothStore((s) => s.photos);
   const filterId = useBoothStore((s) => s.filterId);
   const stickers = useBoothStore((s) => s.stickers);
+  const activeStickerPresetId = useBoothStore((s) => s.activeStickerPresetId);
   const selectedStickerId = useBoothStore((s) => s.selectedStickerId);
   const doodles = useBoothStore((s) => s.doodles);
   const showDateStamp = useBoothStore((s) => s.showDateStamp);
@@ -81,6 +85,7 @@ export function StudioToolbar({
 
   const setFrameId = useBoothStore((s) => s.setFrameId);
   const setFilterId = useBoothStore((s) => s.setFilterId);
+  const applyStickerPreset = useBoothStore((s) => s.applyStickerPreset);
   const removeSticker = useBoothStore((s) => s.removeSticker);
   const undoDoodle = useBoothStore((s) => s.undoDoodle);
   const clearDoodles = useBoothStore((s) => s.clearDoodles);
@@ -94,7 +99,7 @@ export function StudioToolbar({
   const stickerFull = stickers.length >= MAX_STICKERS;
 
   return (
-    <div className="flex flex-col gap-3 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-3 shadow-[0_8px_24px_rgba(28,28,28,0.06)] sm:p-4">
+    <div className="flex min-w-0 flex-col gap-3 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-3 shadow-[0_8px_24px_rgba(28,28,28,0.06)] sm:p-4">
       {/* Tab navigation */}
       <div
         role="tablist"
@@ -228,17 +233,69 @@ export function StudioToolbar({
         </div>
       )}
 
-      {/* Tab 3: Stickers (max 30) */}
+      {/* Tab 3: Sticker Presets + Manual Stickers (max 30) */}
       {activeTab === 'sticker' && (
         <div role="tabpanel" className="flex flex-col gap-3">
-          <div className="flex items-center justify-between gap-2">
-            <p className="text-xs font-medium text-[var(--ink-muted)]">
-              {t(locale, stickerFull ? 'editor.stickerLimit' : 'stickers.hint')}
-            </p>
-            <span className="font-pixel shrink-0 rounded-md bg-[var(--bg-shell)] px-2 py-0.5 text-[11px] text-[var(--ink-primary)]">
-              {stickers.length}/{MAX_STICKERS}
-            </span>
+          {/* 1-Click Cute Sticker Presets */}
+          <div className="flex flex-col gap-1.5 border-b border-[var(--border-subtle)] pb-2.5">
+            <div className="flex items-center justify-between gap-2">
+              <span className="text-xs font-bold text-[var(--ink-primary)]">
+                {t(locale, 'stickers.presetsLabel')}
+              </span>
+              <span className="font-pixel shrink-0 rounded-md bg-[var(--bg-shell)] px-2 py-0.5 text-[11px] text-[var(--ink-primary)]">
+                {stickers.length}/{MAX_STICKERS}
+              </span>
+            </div>
+
+            <div
+              role="group"
+              aria-label={t(locale, 'stickers.presetsLabel')}
+              className="flex items-center gap-1.5 overflow-x-auto pb-1"
+            >
+              <button
+                type="button"
+                aria-pressed={activeStickerPresetId === null && stickers.length === 0}
+                onClick={() => applyStickerPreset(null, [])}
+                className="inline-flex min-h-[38px] shrink-0 cursor-pointer items-center gap-1.5 rounded-xl border border-[var(--border-bezel)] bg-[var(--bg-outer)] px-2.5 py-1.5 text-xs font-semibold text-[var(--ink-primary)] transition-colors hover:border-[var(--ink-primary)]"
+              >
+                <Ban className="h-3.5 w-3.5 shrink-0 text-[var(--ink-muted)]" aria-hidden="true" />
+                <span>{t(locale, 'stickers.presetNone')}</span>
+              </button>
+
+              {STICKER_PRESETS.map((preset) => {
+                const active = activeStickerPresetId === preset.id;
+                const label = t(locale, preset.labelKey);
+                return (
+                  <button
+                    key={preset.id}
+                    type="button"
+                    aria-pressed={active}
+                    aria-label={label}
+                    onClick={() =>
+                      applyStickerPreset(preset.id, buildPresetStickers(preset))
+                    }
+                    className={`inline-flex min-h-[38px] shrink-0 cursor-pointer items-center gap-1.5 rounded-xl border-2 px-2.5 py-1 text-xs font-bold transition-colors ${
+                      active
+                        ? 'border-[var(--ink-primary)] bg-[var(--bg-outer)] text-[var(--ink-primary)] ring-2 ring-[var(--accent-primary)]'
+                        : 'border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--ink-primary)] hover:border-[var(--border-bezel)]'
+                    }`}
+                  >
+                    <img
+                      src={preset.iconSrc}
+                      alt=""
+                      aria-hidden="true"
+                      className="h-4 w-4 shrink-0 object-contain"
+                    />
+                    <span>{label}</span>
+                  </button>
+                );
+              })}
+            </div>
           </div>
+
+          <p className="text-xs font-medium text-[var(--ink-muted)]">
+            {t(locale, stickerFull ? 'editor.stickerLimit' : 'stickers.hint')}
+          </p>
 
           <div className="grid grid-cols-4 gap-2 sm:grid-cols-6">
             {STICKERS.map((sticker, index) => (

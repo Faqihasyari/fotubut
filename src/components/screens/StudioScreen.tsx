@@ -171,7 +171,7 @@ export function StudioScreen() {
         </div>
 
         {/* Right/Bottom tools & Finish CTA */}
-        <div className="flex flex-col gap-3 lg:col-span-5">
+        <div className="flex min-w-0 flex-col gap-3 lg:col-span-5">
           <StudioToolbar
             activeTab={activeTab}
             onTabChange={setActiveTab}

@@ -69,6 +69,7 @@ export interface BoothState {
   screenFlashEnabled: boolean;
   filterId: FilterId;
   stickers: StickerItem[];
+  activeStickerPresetId: string | null;
   selectedStickerId: string | null;
   doodles: DoodleLine[];
   showDateStamp: boolean;
@@ -89,6 +90,7 @@ export interface BoothState {
   setScreenFlashEnabled: (enabled: boolean) => void;
   setFilterId: (filterId: FilterId) => void;
   addSticker: (sticker: StickerItem) => boolean;
+  applyStickerPreset: (presetId: string | null, items: StickerItem[]) => void;
   updateSticker: (
     id: string,
     patch: Partial<Omit<StickerItem, 'id' | 'stickerId'>>,
@@ -134,6 +136,7 @@ export const useBoothStore = create<BoothState>((set, get) => ({
   screenFlashEnabled: false,
   filterId: 'original',
   stickers: [],
+  activeStickerPresetId: null,
   selectedStickerId: null,
   doodles: [],
   showDateStamp: true,
@@ -215,6 +218,17 @@ export const useBoothStore = create<BoothState>((set, get) => ({
     return true;
   },
 
+  applyStickerPreset: (presetId, items) =>
+    set({
+      activeStickerPresetId: presetId,
+      selectedStickerId: null,
+      stickers: items.slice(0, MAX_STICKERS).map((item) => ({
+        ...item,
+        scaleX: clampScale(item.scaleX),
+        scaleY: clampScale(item.scaleY),
+      })),
+    }),
+
   updateSticker: (id, patch) =>
     set((state) => ({
       stickers: state.stickers.map((item) =>
@@ -269,6 +283,7 @@ export const useBoothStore = create<BoothState>((set, get) => ({
       retakeSlot: null,
       filterId: 'original',
       stickers: [],
+      activeStickerPresetId: null,
       selectedStickerId: null,
       doodles: [],
       showDateStamp: true,
