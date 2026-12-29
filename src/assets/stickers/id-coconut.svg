@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- Striped straw -->
+  <path
+    d="M114 90L138 36L160 28"
+    stroke="#1C1C1C"
+    stroke-width="14"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M114 90L138 36L160 28"
+    stroke="#FF7A00"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Tropical leaf accent -->
+  <path
+    d="M66 86C42 74 30 50 42 40C54 32 76 54 80 80Z"
+    fill="#6EE7B7"
+    stroke="#1C1C1C"
+    stroke-width="7"
+    stroke-linejoin="round"
+  />
+  <!-- Coconut shell -->
+  <path
+    d="M42 104C42 84 68 78 100 78C132 78 158 84 158 104C158 148 134 172 100 172C66 172 42 148 42 104Z"
+    fill="#7AD696"
+    stroke="#1C1C1C"
+    stroke-width="8"
+    stroke-linejoin="round"
+  />
+  <!-- Open cream coconut top -->
+  <ellipse cx="100" cy="96" rx="46" ry="15" fill="#FFFDF7" stroke="#1C1C1C" stroke-width="7" />
+  <ellipse cx="100" cy="97" rx="30" ry="8" fill="#DFF5FF" />
+</svg>

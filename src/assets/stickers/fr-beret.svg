@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- Beret stem -->
+  <path d="M98 46C96 34 102 26 110 26" stroke="#1C1C1C" stroke-width="8" stroke-linecap="round" />
+  <!-- Beret dome -->
+  <path
+    d="M32 120C22 92 48 50 104 48C158 46 180 80 172 112C166 134 134 144 98 144C62 144 38 136 32 120Z"
+    fill="#FF6B8B"
+    stroke="#1C1C1C"
+    stroke-width="8"
+    stroke-linejoin="round"
+  />
+  <!-- Headband rim -->
+  <path
+    d="M44 132C70 144 128 144 156 130L152 148C124 158 76 158 48 148L44 132Z"
+    fill="#252436"
+    stroke="#1C1C1C"
+    stroke-width="7"
+    stroke-linejoin="round"
+  />
+  <path d="M62 76C78 66 106 64 124 68" stroke="#FFD6E2" stroke-width="6" stroke-linecap="round" />
+</svg>

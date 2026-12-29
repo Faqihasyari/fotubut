@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- Spire -->
+  <line x1="100" y1="18" x2="100" y2="38" stroke="#1C1C1C" stroke-width="7" stroke-linecap="round" />
+  <!-- Tower silhouette -->
+  <path
+    d="M92 38H108L116 104L154 176H122C116 154 108 144 100 144C92 144 84 154 78 176H46L84 104L92 38Z"
+    fill="#FFD166"
+    stroke="#1C1C1C"
+    stroke-width="8"
+    stroke-linejoin="round"
+  />
+  <!-- Observation decks -->
+  <rect x="76" y="88" width="48" height="14" rx="4" fill="#FF9B42" stroke="#1C1C1C" stroke-width="6.5" />
+  <rect x="64" y="122" width="72" height="14" rx="4" fill="#FF9B42" stroke="#1C1C1C" stroke-width="6.5" />
+  <!-- Inner truss -->
+  <path d="M90 66H110M82 110L118 110" stroke="#1C1C1C" stroke-width="5.5" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- 5 rounded Bali frangipani petals -->
+  <ellipse cx="100" cy="52" rx="22" ry="34" fill="#FFFDF7" stroke="#1C1C1C" stroke-width="7.5" />
+  <ellipse cx="146" cy="85" rx="22" ry="34" transform="rotate(72 146 85)" fill="#FFFDF7" stroke="#1C1C1C" stroke-width="7.5" />
+  <ellipse cx="128" cy="139" rx="22" ry="34" transform="rotate(144 128 139)" fill="#FFFDF7" stroke="#1C1C1C" stroke-width="7.5" />
+  <ellipse cx="72" cy="139" rx="22" ry="34" transform="rotate(216 72 139)" fill="#FFFDF7" stroke="#1C1C1C" stroke-width="7.5" />
+  <ellipse cx="54" cy="85" rx="22" ry="34" transform="rotate(288 54 85)" fill="#FFFDF7" stroke="#1C1C1C" stroke-width="7.5" />
+  <!-- Golden-orange center -->
+  <circle cx="100" cy="100" r="24" fill="#FFD166" />
+  <circle cx="100" cy="100" r="12" fill="#FF7A00" />
+</svg>

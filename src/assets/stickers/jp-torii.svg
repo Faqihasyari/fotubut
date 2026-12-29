@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- Pillars -->
+  <rect x="52" y="56" width="20" height="114" rx="5" fill="#FF6B57" stroke="#1C1C1C" stroke-width="7.5" />
+  <rect x="128" y="56" width="20" height="114" rx="5" fill="#FF6B57" stroke="#1C1C1C" stroke-width="7.5" />
+  <!-- Pillar bases -->
+  <rect x="46" y="152" width="32" height="18" rx="4" fill="#252436" stroke="#1C1C1C" stroke-width="6.5" />
+  <rect x="122" y="152" width="32" height="18" rx="4" fill="#252436" stroke="#1C1C1C" stroke-width="6.5" />
+  <!-- Lower crossbeam -->
+  <rect x="34" y="82" width="132" height="18" rx="6" fill="#FF6B57" stroke="#1C1C1C" stroke-width="7.5" />
+  <!-- Center plaque -->
+  <rect x="88" y="54" width="24" height="34" rx="4" fill="#FFD166" stroke="#1C1C1C" stroke-width="6.5" />
+  <!-- Top curved kasagi beam -->
+  <path
+    d="M20 44C62 56 138 56 180 44L172 64C134 72 66 72 28 64L20 44Z"
+    fill="#FF6B57"
+    stroke="#1C1C1C"
+    stroke-width="7.5"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M18 36C62 49 138 49 182 36L178 48C136 58 64 58 22 48L18 36Z"
+    fill="#252436"
+    stroke="#1C1C1C"
+    stroke-width="6.5"
+    stroke-linejoin="round"
+  />
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- Steam swirls -->
+  <path d="M78 46C72 36 82 28 76 20" stroke="#1C1C1C" stroke-width="6" stroke-linecap="round" />
+  <path d="M112 46C106 36 116 28 110 20" stroke="#1C1C1C" stroke-width="6" stroke-linecap="round" />
+  <!-- Cup handle -->
+  <path
+    d="M140 82C162 82 168 116 140 120"
+    stroke="#1C1C1C"
+    stroke-width="8"
+    stroke-linecap="round"
+  />
+  <!-- Saucer -->
+  <ellipse cx="96" cy="156" rx="64" ry="14" fill="#E6D5C3" stroke="#1C1C1C" stroke-width="7.5" />
+  <!-- Cup body -->
+  <path
+    d="M48 70H144V112C144 138 124 152 96 152C68 152 48 138 48 112V70Z"
+    fill="#FFF8F0"
+    stroke="#1C1C1C"
+    stroke-width="8"
+    stroke-linejoin="round"
+  />
+  <!-- Coffee rim & heart badge -->
+  <ellipse cx="96" cy="70" rx="48" ry="12" fill="#C68B59" stroke="#1C1C1C" stroke-width="7" />
+  <path
+    d="M96 126C96 126 78 115 78 103C78 96 84 92 90 92C93 92 95 95 96 97C97 95 99 92 102 92C108 92 114 96 114 103C114 115 96 126 96 126Z"
+    fill="#FF6B9E"
+    stroke="#1C1C1C"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+</svg>

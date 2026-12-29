@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- Fan arc -->
+  <path
+    d="M100 156L30 88C54 50 146 50 170 88L100 156Z"
+    fill="#FF9B42"
+    stroke="#1C1C1C"
+    stroke-width="8"
+    stroke-linejoin="round"
+  />
+  <!-- Batik-inspired scalloped band & dots -->
+  <path d="M56 112C76 84 124 84 144 112" stroke="#FDF5E6" stroke-width="8" stroke-linecap="round" />
+  <circle cx="100" cy="76" r="6" fill="#FFD166" />
+  <circle cx="76" cy="82" r="5" fill="#FFD166" />
+  <circle cx="124" cy="82" r="5" fill="#FFD166" />
+  <!-- Fan ribs -->
+  <path d="M100 154L74 72M100 154V66M100 154L126 72" stroke="#1C1C1C" stroke-width="4.5" stroke-linecap="round" />
+  <!-- Handle pivot -->
+  <circle cx="100" cy="156" r="14" fill="#4A3728" stroke="#1C1C1C" stroke-width="7" />
+  <circle cx="100" cy="156" r="5" fill="#FFD166" />
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- 5 notched sakura petals -->
+  <path
+    d="M100 72C76 32 76 18 93 22L100 32L107 22C124 18 124 32 100 72Z"
+    fill="#FFB8D2"
+    stroke="#1C1C1C"
+    stroke-width="7.5"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M126 90C156 54 176 62 174 80L164 88L175 94C178 112 158 116 126 90Z"
+    fill="#FFB8D2"
+    stroke="#1C1C1C"
+    stroke-width="7.5"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M116 120C158 134 158 158 140 164L130 156L128 168C112 178 98 160 116 120Z"
+    fill="#FFB8D2"
+    stroke="#1C1C1C"
+    stroke-width="7.5"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M84 120C102 160 88 178 72 168L70 156L60 164C42 158 42 134 84 120Z"
+    fill="#FFB8D2"
+    stroke="#1C1C1C"
+    stroke-width="7.5"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M74 90C42 116 22 112 25 94L36 88L26 80C24 62 44 54 74 90Z"
+    fill="#FFB8D2"
+    stroke="#1C1C1C"
+    stroke-width="7.5"
+    stroke-linejoin="round"
+  />
+  <!-- Stamen & center -->
+  <circle cx="100" cy="100" r="22" fill="#FFF1F4" stroke="#1C1C1C" stroke-width="7" />
+  <circle cx="100" cy="100" r="10" fill="#FFD166" />
+</svg>

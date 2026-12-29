@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- Ears -->
+  <path d="M52 72L44 30L82 52Z" fill="#FFFDF7" stroke="#1C1C1C" stroke-width="8" stroke-linejoin="round" />
+  <path d="M148 72L156 30L118 52Z" fill="#FFFDF7" stroke="#1C1C1C" stroke-width="8" stroke-linejoin="round" />
+  <path d="M55 62L52 44L72 55Z" fill="#FFB8D2" />
+  <path d="M145 62L148 44L128 55Z" fill="#FFB8D2" />
+  <!-- Raised beckoning paw -->
+  <path
+    d="M142 104C158 92 164 68 152 60C140 54 130 68 130 84"
+    fill="#FFFDF7"
+    stroke="#1C1C1C"
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Cat head & chubby body -->
+  <path
+    d="M44 128C44 80 62 52 100 52C138 52 156 80 156 128C156 160 138 172 100 172C62 172 44 160 44 128Z"
+    fill="#FFFDF7"
+    stroke="#1C1C1C"
+    stroke-width="8"
+    stroke-linejoin="round"
+  />
+  <!-- Red collar & gold bell -->
+  <path d="M56 124C84 134 116 134 144 124" stroke="#FF6B57" stroke-width="11" stroke-linecap="round" />
+  <circle cx="100" cy="134" r="12" fill="#FFD166" stroke="#1C1C1C" stroke-width="6" />
+  <!-- Face -->
+  <path d="M72 90C76 84 84 84 88 90" stroke="#1C1C1C" stroke-width="6" stroke-linecap="round" />
+  <path d="M112 90C116 84 124 84 128 90" stroke="#1C1C1C" stroke-width="6" stroke-linecap="round" />
+  <circle cx="100" cy="100" r="4.5" fill="#FF9EBB" />
+  <path d="M92 108C96 113 104 113 108 108" stroke="#1C1C1C" stroke-width="5" stroke-linecap="round" />
+</svg>

@@ -1,7 +1,23 @@
 import cloudFluffySvg from '../assets/stickers/cloud-fluffy.svg';
 import crownMiniSvg from '../assets/stickers/crown-mini.svg';
 import flowerDaisySvg from '../assets/stickers/flower-daisy.svg';
+import frBeretSvg from '../assets/stickers/fr-beret.svg';
+import frCoffeeSvg from '../assets/stickers/fr-coffee.svg';
+import frCroissantSvg from '../assets/stickers/fr-croissant.svg';
+import frEiffelSvg from '../assets/stickers/fr-eiffel.svg';
 import heartCuteSvg from '../assets/stickers/heart-cute.svg';
+import idCoconutSvg from '../assets/stickers/id-coconut.svg';
+import idFanSvg from '../assets/stickers/id-fan.svg';
+import idFrangipaniSvg from '../assets/stickers/id-frangipani.svg';
+import idMonasSvg from '../assets/stickers/id-monas.svg';
+import jpManekiSvg from '../assets/stickers/jp-maneki.svg';
+import jpOnigiriSvg from '../assets/stickers/jp-onigiri.svg';
+import jpSakuraSvg from '../assets/stickers/jp-sakura.svg';
+import jpToriiSvg from '../assets/stickers/jp-torii.svg';
+import krBungeoppangSvg from '../assets/stickers/kr-bungeoppang.svg';
+import krCassetteSvg from '../assets/stickers/kr-cassette.svg';
+import krFingerHeartSvg from '../assets/stickers/kr-finger-heart.svg';
+import krNamsanSvg from '../assets/stickers/kr-namsan.svg';
 import lightningPopSvg from '../assets/stickers/lightning-pop.svg';
 import pixelStarSvg from '../assets/stickers/pixel-star.svg';
 import ribbonPinkSvg from '../assets/stickers/ribbon-pink.svg';
@@ -16,24 +32,49 @@ import { UNIFORM_SLOTS } from './frames';
 
 export const STICKER_DEFAULT_SIZE = 180;
 
+export type StickerCategory =
+  | 'cute'
+  | 'japan'
+  | 'paris'
+  | 'korea'
+  | 'indonesia';
+
 export interface StickerConfig {
   id: string;
+  category: StickerCategory;
+  labelKey: TranslationKey;
   src: string;
 }
 
 export const STICKERS: readonly StickerConfig[] = [
-  { id: 'ribbon-pink', src: ribbonPinkSvg },
-  { id: 'sparkle-gold', src: sparkleGoldSvg },
-  { id: 'cloud-fluffy', src: cloudFluffySvg },
-  { id: 'heart-cute', src: heartCuteSvg },
-  { id: 'pixel-star', src: pixelStarSvg },
-  { id: 'washi-tape', src: washiTapeSvg },
-  { id: 'sunglasses-pixel', src: sunglassesPixelSvg },
-  { id: 'flower-daisy', src: flowerDaisySvg },
-  { id: 'crown-mini', src: crownMiniSvg },
-  { id: 'strawberry', src: strawberrySvg },
-  { id: 'lightning-pop', src: lightningPopSvg },
-  { id: 'smile-stamp', src: smileStampSvg },
+  { id: 'ribbon-pink', category: 'cute', labelKey: 'stickers.item.ribbonPink', src: ribbonPinkSvg },
+  { id: 'sparkle-gold', category: 'cute', labelKey: 'stickers.item.sparkleGold', src: sparkleGoldSvg },
+  { id: 'cloud-fluffy', category: 'cute', labelKey: 'stickers.item.cloudFluffy', src: cloudFluffySvg },
+  { id: 'heart-cute', category: 'cute', labelKey: 'stickers.item.heartCute', src: heartCuteSvg },
+  { id: 'pixel-star', category: 'cute', labelKey: 'stickers.item.pixelStar', src: pixelStarSvg },
+  { id: 'washi-tape', category: 'cute', labelKey: 'stickers.item.washiTape', src: washiTapeSvg },
+  { id: 'sunglasses-pixel', category: 'cute', labelKey: 'stickers.item.sunglassesPixel', src: sunglassesPixelSvg },
+  { id: 'flower-daisy', category: 'cute', labelKey: 'stickers.item.flowerDaisy', src: flowerDaisySvg },
+  { id: 'crown-mini', category: 'cute', labelKey: 'stickers.item.crownMini', src: crownMiniSvg },
+  { id: 'strawberry', category: 'cute', labelKey: 'stickers.item.strawberry', src: strawberrySvg },
+  { id: 'lightning-pop', category: 'cute', labelKey: 'stickers.item.lightningPop', src: lightningPopSvg },
+  { id: 'smile-stamp', category: 'cute', labelKey: 'stickers.item.smileStamp', src: smileStampSvg },
+  { id: 'jp-sakura', category: 'japan', labelKey: 'stickers.item.jpSakura', src: jpSakuraSvg },
+  { id: 'jp-onigiri', category: 'japan', labelKey: 'stickers.item.jpOnigiri', src: jpOnigiriSvg },
+  { id: 'jp-torii', category: 'japan', labelKey: 'stickers.item.jpTorii', src: jpToriiSvg },
+  { id: 'jp-maneki', category: 'japan', labelKey: 'stickers.item.jpManeki', src: jpManekiSvg },
+  { id: 'fr-eiffel', category: 'paris', labelKey: 'stickers.item.frEiffel', src: frEiffelSvg },
+  { id: 'fr-croissant', category: 'paris', labelKey: 'stickers.item.frCroissant', src: frCroissantSvg },
+  { id: 'fr-beret', category: 'paris', labelKey: 'stickers.item.frBeret', src: frBeretSvg },
+  { id: 'fr-coffee', category: 'paris', labelKey: 'stickers.item.frCoffee', src: frCoffeeSvg },
+  { id: 'kr-namsan', category: 'korea', labelKey: 'stickers.item.krNamsan', src: krNamsanSvg },
+  { id: 'kr-bungeoppang', category: 'korea', labelKey: 'stickers.item.krBungeoppang', src: krBungeoppangSvg },
+  { id: 'kr-finger-heart', category: 'korea', labelKey: 'stickers.item.krFingerHeart', src: krFingerHeartSvg },
+  { id: 'kr-cassette', category: 'korea', labelKey: 'stickers.item.krCassette', src: krCassetteSvg },
+  { id: 'id-frangipani', category: 'indonesia', labelKey: 'stickers.item.idFrangipani', src: idFrangipaniSvg },
+  { id: 'id-coconut', category: 'indonesia', labelKey: 'stickers.item.idCoconut', src: idCoconutSvg },
+  { id: 'id-monas', category: 'indonesia', labelKey: 'stickers.item.idMonas', src: idMonasSvg },
+  { id: 'id-fan', category: 'indonesia', labelKey: 'stickers.item.idFan', src: idFanSvg },
 ] as const;
 
 export function getStickerById(id: string): StickerConfig | undefined {

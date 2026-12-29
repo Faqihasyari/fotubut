@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- Golden flame tip -->
+  <path
+    d="M100 16C109 28 112 40 100 48C88 40 91 28 100 16Z"
+    fill="#FFD166"
+    stroke="#1C1C1C"
+    stroke-width="6.5"
+    stroke-linejoin="round"
+  />
+  <!-- Upper crown deck -->
+  <rect x="84" y="48" width="32" height="14" rx="4" fill="#FFFDF7" stroke="#1C1C1C" stroke-width="6.5" />
+  <!-- Tall obelisk shaft -->
+  <path d="M90 62H110L116 140H84L90 62Z" fill="#FFFDF7" stroke="#1C1C1C" stroke-width="7.5" stroke-linejoin="round" />
+  <!-- Wide lower goblet deck -->
+  <path d="M54 134H146L134 156H66L54 134Z" fill="#FF9B42" stroke="#1C1C1C" stroke-width="7.5" stroke-linejoin="round" />
+  <!-- Base pedestal -->
+  <rect x="44" y="156" width="112" height="22" rx="6" fill="#E6D5C3" stroke="#1C1C1C" stroke-width="7.5" />
+</svg>

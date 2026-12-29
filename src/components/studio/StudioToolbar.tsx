@@ -298,13 +298,13 @@ export function StudioToolbar({
           </p>
 
           <div className="grid grid-cols-4 gap-2 sm:grid-cols-6">
-            {STICKERS.map((sticker, index) => (
+            {STICKERS.map((sticker) => (
               <button
                 key={sticker.id}
                 type="button"
                 disabled={stickerFull}
                 onClick={() => onAddSticker(sticker.id)}
-                aria-label={`${t(locale, 'editor.tabSticker')} ${index + 1}`}
+                aria-label={t(locale, sticker.labelKey)}
                 className="flex aspect-square min-h-[48px] cursor-pointer items-center justify-center rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-outer)] p-2 transition-transform hover:border-[var(--ink-primary)] active:scale-95 disabled:cursor-not-allowed disabled:opacity-40"
               >
                 <img
