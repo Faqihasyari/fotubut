@@ -82,7 +82,8 @@
   .ambient-drift-a,
   .ambient-drift-b,
   .ambient-drift-c,
-  .ambient-motif-float {
+  .ambient-motif-float,
+  .animate-strip-print {
     animation: none !important;
     transform: none !important;
   }
@@ -197,6 +198,22 @@
 .ambient-motif-float {
   animation: ambient-motif-float var(--motif-duration, 14s) ease-in-out
     var(--motif-delay, 0s) infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes strip-print-out {
+  0% {
+    transform: translateY(-102%);
+    opacity: 0.75;
+  }
+  100% {
+    transform: translateY(0%);
+    opacity: 1;
+  }
+}
+
+.animate-strip-print {
+  animation: strip-print-out 1.2s cubic-bezier(0.22, 1, 0.36, 1) both;
   will-change: transform, opacity;
 }
 

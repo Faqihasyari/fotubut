@@ -4,7 +4,9 @@ import { useEffect, useRef, useState } from 'react';
 import { CANVAS_HEIGHT, CANVAS_WIDTH } from '../../config/frames';
 import { DOODLE_COLORS } from '../../config/stickers';
 import { t } from '../../i18n/translations';
+import { exportStageToDataUrl } from '../../lib/exportStrip';
 import { useBoothStore, type DoodleWidth } from '../../store/useBoothStore';
+import { Mascot } from '../layout/Mascot';
 import { BoothStage, type StudioTab } from '../studio/BoothStage';
 import { StudioToolbar } from '../studio/StudioToolbar';
 
@@ -25,6 +27,7 @@ export function StudioScreen() {
   const setRetakeSlot = useBoothStore((s) => s.setRetakeSlot);
   const addSticker = useBoothStore((s) => s.addSticker);
   const selectSticker = useBoothStore((s) => s.selectSticker);
+  const setExportedDataUrl = useBoothStore((s) => s.setExportedDataUrl);
 
   const stageRef = useRef<Konva.Stage | null>(null);
   const stageContainerRef = useRef<HTMLDivElement | null>(null);
@@ -33,6 +36,7 @@ export function StudioScreen() {
   const [doodleColor, setDoodleColor] = useState<string>(DOODLE_COLORS[0].hex);
   const [doodleWidth, setDoodleWidth] = useState<DoodleWidth>(16);
   const [mobileZoomed, setMobileZoomed] = useState(false);
+  const [isExporting, setIsExporting] = useState(false);
 
   const [boxSize, setBoxSize] = useState({ width: 320, height: 520 });
   const [isDesktop, setIsDesktop] = useState<boolean>(() =>
@@ -102,9 +106,20 @@ export function StudioScreen() {
     setScreen('camera');
   };
 
-  const handleFinish = () => {
+  const handleFinish = async () => {
+    if (isExporting) return;
+    setIsExporting(true);
     selectSticker(null);
-    setScreen('result');
+    try {
+      const stage = stageRef.current;
+      if (stage) {
+        const dataUrl = await exportStageToDataUrl(stage);
+        setExportedDataUrl(dataUrl);
+      }
+      setScreen('result');
+    } finally {
+      setIsExporting(false);
+    }
   };
 
   return (
@@ -185,14 +200,32 @@ export function StudioScreen() {
 
           <button
             type="button"
-            onClick={handleFinish}
-            className="inline-flex min-h-[48px] w-full cursor-pointer items-center justify-center gap-2 rounded-lg bg-[var(--accent-primary)] px-6 py-2.5 text-sm font-bold text-[var(--ink-primary)] shadow-[0_4px_14px_rgba(28,28,28,0.1)] transition-[background-color,transform] hover:bg-[var(--accent-primary-hover)] active:translate-y-[1px] sm:text-base"
+            onClick={() => {
+              void handleFinish();
+            }}
+            disabled={isExporting}
+            className="inline-flex min-h-[48px] w-full cursor-pointer items-center justify-center gap-2 rounded-lg bg-[var(--accent-primary)] px-6 py-2.5 text-sm font-bold text-[var(--ink-primary)] shadow-[0_4px_14px_rgba(28,28,28,0.1)] transition-[background-color,transform] hover:bg-[var(--accent-primary-hover)] active:translate-y-[1px] disabled:cursor-wait disabled:opacity-75 sm:text-base"
           >
             <Check className="h-4 w-4 shrink-0 stroke-[2.75]" aria-hidden="true" />
             <span>{t(locale, 'editor.done')}</span>
           </button>
         </div>
       </div>
+
+      {isExporting && (
+        <div
+          role="status"
+          aria-live="polite"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[var(--ink-primary)]/40 p-4 backdrop-blur-[2px]"
+        >
+          <div className="flex w-full max-w-xs flex-col items-center gap-3 rounded-2xl border-2 border-[var(--ink-primary)] bg-[var(--bg-surface)] px-6 py-6 text-center shadow-[0_14px_32px_rgba(28,28,28,0.2)]">
+            <Mascot decorative className="h-28 w-28" />
+            <p className="font-sans text-base font-bold text-[var(--ink-primary)]">
+              {t(locale, 'result.exporting')}
+            </p>
+          </div>
+        </div>
+      )}
     </section>
   );
 }
