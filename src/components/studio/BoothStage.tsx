@@ -288,9 +288,11 @@ export function BoothStage({
 
   const stageWidth = Math.max(1, Math.round(CANVAS_WIDTH * displayScale));
   const stageHeight = Math.max(1, Math.round(CANVAS_HEIGHT * displayScale));
-  const safeScale = Math.max(displayScale, 0.15);
-  const anchorSize = Math.round(22 / safeScale);
-  const borderWidth = Math.max(2, Math.round(2 / safeScale));
+  const isTouchViewport =
+    typeof window !== 'undefined' &&
+    (window.matchMedia?.('(pointer: coarse)').matches ||
+      window.innerWidth < 768);
+  const anchorSize = isTouchViewport ? 16 : 12;
   const minBoxSize = STICKER_DEFAULT_SIZE * MIN_STICKER_SCALE * displayScale;
   const maxBoxSize = STICKER_DEFAULT_SIZE * MAX_STICKER_SCALE * displayScale;
 
@@ -407,12 +409,14 @@ export function BoothStage({
               'bottom-right',
             ]}
             anchorSize={anchorSize}
-            anchorCornerRadius={Math.round(6 / safeScale)}
+            anchorCornerRadius={4}
             anchorStroke="#1C1C1C"
+            anchorStrokeWidth={1.5}
             anchorFill="#FFFFFF"
             borderStroke="#FF7A00"
-            borderStrokeWidth={borderWidth}
-            rotateAnchorOffset={Math.round(32 / safeScale)}
+            borderStrokeWidth={2}
+            padding={4}
+            rotateAnchorOffset={24}
             boundBoxFunc={(oldBox, newBox) => {
               if (
                 Math.abs(newBox.width) < minBoxSize ||
