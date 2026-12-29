@@ -91,8 +91,21 @@ interface PresetPlacement {
   rotation: number;
 }
 
+export const STICKER_CATEGORIES: readonly {
+  id: 'all' | StickerCategory;
+  labelKey: TranslationKey;
+}[] = [
+  { id: 'all', labelKey: 'stickers.category.all' },
+  { id: 'cute', labelKey: 'stickers.category.cute' },
+  { id: 'japan', labelKey: 'stickers.category.japan' },
+  { id: 'paris', labelKey: 'stickers.category.paris' },
+  { id: 'korea', labelKey: 'stickers.category.korea' },
+  { id: 'indonesia', labelKey: 'stickers.category.indonesia' },
+] as const;
+
 export interface StickerPreset {
   id: string;
+  category: StickerCategory;
   labelKey: TranslationKey;
   iconSrc: string;
   placements: readonly PresetPlacement[];
@@ -111,6 +124,7 @@ function p(
 export const STICKER_PRESETS: readonly StickerPreset[] = [
   {
     id: 'sweet-ribbon',
+    category: 'cute',
     labelKey: 'stickers.preset.sweetRibbon',
     iconSrc: ribbonPinkSvg,
     placements: [
@@ -126,6 +140,7 @@ export const STICKER_PRESETS: readonly StickerPreset[] = [
   },
   {
     id: 'sky-sparkle',
+    category: 'cute',
     labelKey: 'stickers.preset.skySparkle',
     iconSrc: sparkleGoldSvg,
     placements: [
@@ -141,6 +156,7 @@ export const STICKER_PRESETS: readonly StickerPreset[] = [
   },
   {
     id: 'y2k-pop',
+    category: 'cute',
     labelKey: 'stickers.preset.y2kPop',
     iconSrc: sunglassesPixelSvg,
     placements: [
@@ -156,6 +172,7 @@ export const STICKER_PRESETS: readonly StickerPreset[] = [
   },
   {
     id: 'royal-cute',
+    category: 'cute',
     labelKey: 'stickers.preset.royalCute',
     iconSrc: crownMiniSvg,
     placements: [
@@ -171,6 +188,7 @@ export const STICKER_PRESETS: readonly StickerPreset[] = [
   },
   {
     id: 'berry-bloom',
+    category: 'cute',
     labelKey: 'stickers.preset.berryBloom',
     iconSrc: strawberrySvg,
     placements: [
@@ -186,6 +204,7 @@ export const STICKER_PRESETS: readonly StickerPreset[] = [
   },
   {
     id: 'sunny-smile',
+    category: 'cute',
     labelKey: 'stickers.preset.sunnySmile',
     iconSrc: smileStampSvg,
     placements: [
@@ -201,6 +220,7 @@ export const STICKER_PRESETS: readonly StickerPreset[] = [
   },
   {
     id: 'tape-scrap',
+    category: 'cute',
     labelKey: 'stickers.preset.tapeScrap',
     iconSrc: washiTapeSvg,
     placements: [
@@ -216,6 +236,7 @@ export const STICKER_PRESETS: readonly StickerPreset[] = [
   },
   {
     id: 'thunder-cool',
+    category: 'cute',
     labelKey: 'stickers.preset.thunderCool',
     iconSrc: lightningPopSvg,
     placements: [
@@ -231,6 +252,7 @@ export const STICKER_PRESETS: readonly StickerPreset[] = [
   },
   {
     id: 'dream-cloud',
+    category: 'cute',
     labelKey: 'stickers.preset.dreamCloud',
     iconSrc: cloudFluffySvg,
     placements: [
@@ -246,6 +268,7 @@ export const STICKER_PRESETS: readonly StickerPreset[] = [
   },
   {
     id: 'love-letter',
+    category: 'cute',
     labelKey: 'stickers.preset.loveLetter',
     iconSrc: heartCuteSvg,
     placements: [
@@ -261,6 +284,7 @@ export const STICKER_PRESETS: readonly StickerPreset[] = [
   },
   {
     id: 'party-mix',
+    category: 'cute',
     labelKey: 'stickers.preset.partyMix',
     iconSrc: crownMiniSvg,
     placements: [
@@ -276,6 +300,7 @@ export const STICKER_PRESETS: readonly StickerPreset[] = [
   },
   {
     id: 'minimal-corners',
+    category: 'cute',
     labelKey: 'stickers.preset.minimalCorners',
     iconSrc: flowerDaisySvg,
     placements: [
@@ -285,6 +310,70 @@ export const STICKER_PRESETS: readonly StickerPreset[] = [
       p(2, 'bl', 'heart-cute', 0.46, -12),
       p(3, 'tr', 'sparkle-gold', 0.5, 12),
       p(3, 'bl', 'heart-cute', 0.46, 10),
+    ],
+  },
+  {
+    id: 'tokyo-sakura',
+    category: 'japan',
+    labelKey: 'stickers.preset.tokyoSakura',
+    iconSrc: jpSakuraSvg,
+    placements: [
+      p(0, 'tl', 'jp-sakura', 0.72, -14),
+      p(0, 'br', 'jp-onigiri', 0.64, 10),
+      p(1, 'tr', 'jp-torii', 0.68, 12),
+      p(1, 'bl', 'sparkle-gold', 0.54, -12),
+      p(2, 'tl', 'jp-maneki', 0.7, -10),
+      p(2, 'br', 'jp-sakura', 0.66, 16),
+      p(3, 'tr', 'jp-onigiri', 0.64, -10),
+      p(3, 'bl', 'jp-sakura', 0.68, -14),
+    ],
+  },
+  {
+    id: 'paris-cafe',
+    category: 'paris',
+    labelKey: 'stickers.preset.parisCafe',
+    iconSrc: frEiffelSvg,
+    placements: [
+      p(0, 'tl', 'fr-beret', 0.74, -16),
+      p(0, 'br', 'fr-eiffel', 0.72, 10),
+      p(1, 'tr', 'fr-croissant', 0.7, 14),
+      p(1, 'bl', 'ribbon-pink', 0.64, -12),
+      p(2, 'tl', 'fr-coffee', 0.68, -10),
+      p(2, 'br', 'heart-cute', 0.54, 14),
+      p(3, 'tr', 'fr-eiffel', 0.7, 12),
+      p(3, 'bl', 'fr-croissant', 0.66, -14),
+    ],
+  },
+  {
+    id: 'seoul-pop',
+    category: 'korea',
+    labelKey: 'stickers.preset.seoulPop',
+    iconSrc: krFingerHeartSvg,
+    placements: [
+      p(0, 'tl', 'kr-finger-heart', 0.72, -12),
+      p(0, 'br', 'pixel-star', 0.56, 12),
+      p(1, 'tr', 'kr-namsan', 0.72, 10),
+      p(1, 'bl', 'kr-bungeoppang', 0.7, -12),
+      p(2, 'tl', 'kr-cassette', 0.74, -14),
+      p(2, 'br', 'sparkle-gold', 0.56, 14),
+      p(3, 'tr', 'kr-finger-heart', 0.68, 12),
+      p(3, 'bl', 'kr-bungeoppang', 0.68, 10),
+    ],
+  },
+  {
+    id: 'bali-sunny',
+    category: 'indonesia',
+    labelKey: 'stickers.preset.baliSunny',
+    iconSrc: idFrangipaniSvg,
+    placements: [
+      p(0, 'tl', 'id-frangipani', 0.7, -12),
+      p(0, 'br', 'id-coconut', 0.7, 12),
+      p(1, 'tr', 'cloud-fluffy', 0.72, 8),
+      p(1, 'bl', 'id-monas', 0.72, -10),
+      p(2, 'tl', 'id-fan', 0.72, -14),
+      p(2, 'br', 'sparkle-gold', 0.56, 14),
+      p(3, 'tr', 'id-coconut', 0.68, 10),
+      p(3, 'bl', 'id-frangipani', 0.68, -12),
     ],
   },
 ] as const;

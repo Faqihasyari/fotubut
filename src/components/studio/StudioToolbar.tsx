@@ -17,8 +17,10 @@ import {
   buildPresetStickers,
   DOODLE_BRUSH_WIDTHS,
   DOODLE_COLORS,
+  STICKER_CATEGORIES,
   STICKER_PRESETS,
   STICKERS,
+  type StickerCategory,
 } from '../../config/stickers';
 import { t, type TranslationKey } from '../../i18n/translations';
 import {
@@ -94,9 +96,21 @@ export function StudioToolbar({
   const setStripFont = useBoothStore((s) => s.setStripFont);
 
   const [confirmClearDoodles, setConfirmClearDoodles] = useState(false);
+  const [stickerCategory, setStickerCategory] = useState<
+    'all' | StickerCategory
+  >('all');
 
   const captionLength = Array.from(caption).length;
   const stickerFull = stickers.length >= MAX_STICKERS;
+
+  const visiblePresets =
+    stickerCategory === 'all'
+      ? STICKER_PRESETS
+      : STICKER_PRESETS.filter((preset) => preset.category === stickerCategory);
+  const visibleStickers =
+    stickerCategory === 'all'
+      ? STICKERS
+      : STICKERS.filter((sticker) => sticker.category === stickerCategory);
 
   return (
     <div className="flex min-w-0 flex-col gap-3 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-3 shadow-[0_8px_24px_rgba(28,28,28,0.06)] sm:p-4">
@@ -233,10 +247,36 @@ export function StudioToolbar({
         </div>
       )}
 
-      {/* Tab 3: Sticker Presets + Manual Stickers (max 30) */}
+      {/* Tab 3: Category Filter + Sticker Presets + Manual Stickers (max 30) */}
       {activeTab === 'sticker' && (
-        <div role="tabpanel" className="flex flex-col gap-3">
-          {/* 1-Click Cute Sticker Presets */}
+        <div role="tabpanel" className="flex min-w-0 flex-col gap-3">
+          {/* Compact Category Filter Chips */}
+          <div
+            role="group"
+            aria-label={t(locale, 'stickers.categoriesLabel')}
+            className="flex items-center gap-1.5 overflow-x-auto pb-0.5"
+          >
+            {STICKER_CATEGORIES.map((category) => {
+              const active = stickerCategory === category.id;
+              return (
+                <button
+                  key={category.id}
+                  type="button"
+                  aria-pressed={active}
+                  onClick={() => setStickerCategory(category.id)}
+                  className={`min-h-[34px] shrink-0 cursor-pointer rounded-full px-3 py-1 text-xs font-semibold transition-colors ${
+                    active
+                      ? 'bg-[var(--ink-primary)] text-[var(--bg-surface)]'
+                      : 'bg-[var(--bg-shell)] text-[var(--ink-primary)] hover:bg-[var(--bg-outer)]'
+                  }`}
+                >
+                  {t(locale, category.labelKey)}
+                </button>
+              );
+            })}
+          </div>
+
+          {/* 1-Click Sticker Presets */}
           <div className="flex flex-col gap-1.5 border-b border-[var(--border-subtle)] pb-2.5">
             <div className="flex items-center justify-between gap-2">
               <span className="text-xs font-bold text-[var(--ink-primary)]">
@@ -262,7 +302,7 @@ export function StudioToolbar({
                 <span>{t(locale, 'stickers.presetNone')}</span>
               </button>
 
-              {STICKER_PRESETS.map((preset) => {
+              {visiblePresets.map((preset) => {
                 const active = activeStickerPresetId === preset.id;
                 const label = t(locale, preset.labelKey);
                 return (
@@ -297,8 +337,8 @@ export function StudioToolbar({
             {t(locale, stickerFull ? 'editor.stickerLimit' : 'stickers.hint')}
           </p>
 
-          <div className="grid grid-cols-4 gap-2 sm:grid-cols-6">
-            {STICKERS.map((sticker) => (
+          <div className="grid max-h-[220px] grid-cols-4 gap-2 overflow-y-auto pr-0.5 sm:grid-cols-6">
+            {visibleStickers.map((sticker) => (
               <button
                 key={sticker.id}
                 type="button"
